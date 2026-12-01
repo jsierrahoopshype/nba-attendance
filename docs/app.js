@@ -109,6 +109,15 @@ const face = (id, name) => {
 const teamLogo = team => logoUrl(team) ? '<i class="lg" data-t="' + esc(team) + '"></i>' : "";
 const arenaLogo = slug => '<i class="lg" data-a="' + esc(slug) + '"></i>';
 const teamLabel = team => teamLogo(team) + esc(team);
+/* Franchise names as they were in the seasons a page covers (a building that
+   closed in 1985 shows the Kansas City Kings). Generated arena/city pages bake
+   window.ENTITY_TEAMS (prerender_pages.py); elsewhere these are no-ops. */
+const ERA_TEAMS = window.ENTITY_TEAMS || {};
+const eraTeam = team => (ERA_TEAMS.cards && ERA_TEAMS.cards[team]) || team;
+const eraDrawRow = r => {
+  const d = ERA_TEAMS.draw && ERA_TEAMS.draw[String(r.teamId)];
+  return d ? { ...r, team: d[0], historical: d.slice(1) } : r;
+};
 
 let HEADS = null, ARENA_TEAM = null, hydrateQueued = false;
 const headsP = fetch(DATA + "/heads.json").then(r => r.ok ? r.json() : {}).catch(() => ({}))

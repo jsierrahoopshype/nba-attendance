@@ -44,6 +44,8 @@ DOCS_DIR = os.path.join(HERE, "docs")
 # github.io, and a relative canonical resolves to whichever host served it).
 SITE = "https://hoopsmatic.com/nba-attendance/"
 
+import prerender_pages  # noqa: E402  (main content before JavaScript)
+
 
 def player_slug(name, person_id):
     """Canonical player page filename stem — "{name-slug}-{personId}", e.g.
@@ -97,7 +99,7 @@ def _write(path, content):
         f.write(content)
 
 
-def _bake(template, *, title, description, canonical, name_html, entity_global):
+def _bake(template, *, title, description, canonical, name_html, entity_global, fill=None):
     """Patch one shell template into a self-contained static page for one entity.
 
     entity_global is a raw `<script>window.ENTITY_X = "...";</script>` tag —
@@ -127,11 +129,36 @@ def _bake(template, *, title, description, canonical, name_html, entity_global):
         entity_global + '\n<script src="../app.js"></script>', 1,
     )
     out = out.replace('href="index.html"', 'href="../index.html"')
+    fill = fill or {}
     out = out.replace(
         '<div id="head"></div>',
-        '<div id="head"><div class="ehead"><h1>' + name_html + "</h1></div></div>", 1,
+        '<div id="head">' + fill.get("head", '<div class="ehead"><h1>' + name_html + "</h1></div>") + "</div>", 1,
     )
+    # Main content before JavaScript (prerender_pages.py): the page's own
+    # script replaces each of these blocks with its interactive version.
+    for pattern, key in _FILL_SLOTS:
+        if fill.get(key) is not None:
+            out = re.sub(pattern, lambda m, v=fill[key]: m.group(1) + v + m.group(2), out, count=1, flags=re.S)
     return out
+
+
+def _teams_global(fill):
+    """window.ENTITY_TEAMS: the franchise names this page's seasons used (see
+    prerender_pages.era_map), so the page's script names teams the same way."""
+    t = (fill or {}).get("teams")
+    if not t or not (t.get("cards") or t.get("draw")):
+        return ""
+    return "\n<script>window.ENTITY_TEAMS = " + json.dumps(t, ensure_ascii=False, sort_keys=True).replace("</", "<\\/") + ";</script>"
+
+
+# (regex with the slot's opening and closing tag as groups 1 and 2, fill key)
+_FILL_SLOTS = [
+    (r'(<div id="buildings">)(</div>)', "buildings"),
+    (r'(<div id="cards">)(</div>)', "cards"),
+    (r'(<div id="result">)<div class="loading">Loading…</div>(</div>)', "result"),
+    (r'(<div class="block" id="related">)(</div>)', "related"),
+    (r'(<div class="foot" id="foot">).*?(</div>)', "foot"),
+]
 
 
 def generate_arena_pages(docs_dir=DOCS_DIR):
@@ -148,10 +175,11 @@ def generate_arena_pages(docs_dir=DOCS_DIR):
             "Attendance records, win/loss splits, and road-team draw history for "
             + name + " in " + city + "."
         )
+        fill = prerender_pages.render_arena(docs_dir, slug)
         entity_global = '<script>window.ENTITY_SLUG = "' + _js_str(slug) + '";</script>'
         html = _bake(template, title=title, description=description,
                      canonical=SITE + "arenas/" + slug + ".html", name_html=_esc(name),
-                     entity_global=entity_global)
+                     entity_global=entity_global + _teams_global(fill), fill=fill)
         _write(os.path.join(out_dir, slug + ".html"), html)
     return len(index)
 
@@ -169,10 +197,11 @@ def generate_city_pages(docs_dir=DOCS_DIR):
         description = _esc(
             "NBA arena attendance and records for every building in " + name + "."
         )
+        fill = prerender_pages.render_city(docs_dir, slug)
         entity_global = '<script>window.ENTITY_SLUG = "' + _js_str(slug) + '";</script>'
         html = _bake(template, title=title, description=description,
                      canonical=SITE + "cities/" + slug + ".html", name_html=_esc(name),
-                     entity_global=entity_global)
+                     entity_global=entity_global + _teams_global(fill), fill=fill)
         _write(os.path.join(out_dir, slug + ".html"), html)
     return len(index)
 
@@ -239,14 +268,37 @@ def generate_player_pages(docs_dir=DOCS_DIR):
     return len(index)
 
 
-def generate_entity_pages(docs_dir=DOCS_DIR, kinds=("arenas", "cities", "players")):
+_FP_SLOT = re.compile(r'<div id="frontpageGrid"[^>]*><!--fp:start-->.*?<!--fp:end--></div>', re.S)
+
+
+def generate_front_page(docs_dir=DOCS_DIR):
+    """Write the six front-page ranking boxes into docs/index.html between its
+    <!--fp:start--> and <!--fp:end--> markers (the page is its own template:
+    re-running replaces the previous fill). The script in index.html replaces
+    them with the interactive boxes. Returns 1 if written, 0 if skipped."""
+    path = os.path.join(docs_dir, "index.html")
+    html = _read(path)
+    inner = prerender_pages.render_front(docs_dir)
+    if inner is None or not _FP_SLOT.search(html):
+        return 0
+    block = '<div id="frontpageGrid" class="fp-grid"><!--fp:start-->' + inner + "<!--fp:end--></div>"
+    new = _FP_SLOT.sub(lambda m: block, html, count=1)
+    if new != html:
+        _write(path, new)
+    return 1
+
+
+def generate_entity_pages(docs_dir=DOCS_DIR, kinds=("arenas", "cities", "players", "front")):
     counts = {}
+    prerender_pages.clear_cache()
     if "arenas" in kinds:
         counts["arenas"] = generate_arena_pages(docs_dir)
     if "cities" in kinds:
         counts["cities"] = generate_city_pages(docs_dir)
     if "players" in kinds:
         counts["players"] = generate_player_pages(docs_dir)
+    if "front" in kinds:
+        counts["front page"] = generate_front_page(docs_dir)
     # Sitemap is rebuilt from what's on disk, so it's always complete even
     # when only some page kinds were regenerated.
     from generate_sitemap import generate_sitemap
