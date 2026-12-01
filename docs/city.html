@@ -45,7 +45,8 @@ function currentDraw() {
   if (vs || ts) {
     if (seasonAbsentFromDraw(city.draw_seasons, season)) return { absent: true, players: [], teams: [] };
     const k = drawKey(season);
-    return { absent: false, players: (vs && vs[k]) || [], teams: (ts && ts[k]) || [] };
+    const teams = (ts && ts[k]) || [];
+    return { absent: false, players: (vs && vs[k]) || [], teams: season == null ? teams.map(eraDrawRow) : teams };
   }
   const ok = season == null || season === 2026;
   return { absent: !ok, players: city.visiting_draw || [], teams: city.team_draw || [] };
@@ -120,10 +121,20 @@ function currentView(gtLabel) {
 function renderCards() {
   const o = (over || []).find(x => x.slug === city.slug);
   const arenaCount = (city.buildings || []).length;
-  const lines = [
-    arenaCount + " arena" + (arenaCount === 1 ? "" : "s") + " · " +
-      fmtInt(city.total_games) + " games hosted · " + esc(seasons(city.first_season, city.last_season)),
-  ];
+  const lines = [];
+  // Attendance and draw lead (the section is about attendance); the same
+  // lines are baked into the static page by prerender_pages.py.
+  if (o) {
+    lines.push("Average attendance: " + (o.avg_attendance == null
+      ? "no attendance on record before 1979-80"
+      : fmtInt(o.avg_attendance) + " a game (" + esc(o.avg_attendance_label || "") + ")"));
+    if (o.biggest_draw) lines.push("Biggest road draw: " + esc(eraTeam(o.biggest_draw.team)) + " — " +
+      signed(o.biggest_draw.mean_delta) + " extra fans a game (" + o.biggest_draw.games + " g, min 15)");
+    if (o.winningest_team) lines.push("Winningest team: " + esc(eraTeam(o.winningest_team.team)) + " — " +
+      pct(o.winningest_team.win_pct) + " (" + fmtInt(o.winningest_team.games) + " g)");
+  }
+  lines.push(arenaCount + " arena" + (arenaCount === 1 ? "" : "s") + " · " +
+    fmtInt(city.total_games) + " games hosted · " + esc(seasons(city.first_season, city.last_season)));
   if (o) {
     lines.push("Top scorer: " + (o.top_scorer
       ? plainPlayerLink(o.top_scorer.personId, o.top_scorer.name) + " — " + fmtInt(o.top_scorer.points) + " pts"
