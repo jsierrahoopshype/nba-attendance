@@ -177,12 +177,27 @@ def generate_city_pages(docs_dir=DOCS_DIR):
     return len(index)
 
 
+# Player pages stay up for visitors but are kept out of Google's index (thin
+# pre-JS content, almost no search traffic). "follow" keeps link equity flowing
+# to arena/city pages. Arena, city and front pages must NOT get this tag.
+ROBOTS_NOINDEX = '<meta name="robots" content="noindex, follow">'
+
+
+def _noindex(html):
+    """Insert ROBOTS_NOINDEX as its own line right after the line holding <head>."""
+    assert 'name="robots"' not in html
+    i = html.index("<head>")
+    j = html.index("\n", i) + 1
+    return html[:j] + ROBOTS_NOINDEX + "\n" + html[j:]
+
+
 def _redirect_stub(target):
     """Minimal static redirect to `target` (a sibling file in the same directory).
     Cheap alongside the real canonical page — meta-refresh as the no-JS
     fallback, an immediate replace() for everyone else."""
     return (
         "<!doctype html>\n<html><head><meta charset=\"utf-8\">\n"
+        + ROBOTS_NOINDEX + "\n"
         '<meta http-equiv="refresh" content="0; url=' + target + '">\n'
         '<link rel="canonical" href="' + SITE + 'players/' + target + '">\n'
         "<script>location.replace(" + json.dumps(target) + ");</script>\n"
@@ -212,6 +227,7 @@ def generate_player_pages(docs_dir=DOCS_DIR):
         html = _bake(template, title=title, description=description,
                      canonical=SITE + "players/" + slug + ".html", name_html=_esc(name),
                      entity_global=entity_global)
+        html = _noindex(html)
         _write(os.path.join(out_dir, slug + ".html"), html)
         # Cheap legacy redirect: the bare-id filename from the last regen (and
         # anyone who bookmarked/shared it in the meantime) still resolves,

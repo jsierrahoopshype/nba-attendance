@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build docs/sitemap.xml for https://hoopsmatic.com/nba-attendance/.
 
-Lists every indexable page: the hub, every arena page, every city page and
-every real player page. Left out: the old query-string shells
+Lists every indexable page: the hub, every arena page and every city page.
+Player pages are left out entirely (they carry noindex, follow). Also left out: the old query-string shells
 (docs/arena.html, city.html, player.html, which only redirect), the
 bare-personId player redirect stubs, and any page whose robots meta says
 noindex.
@@ -37,7 +37,7 @@ _CANON = re.compile(r'<link rel="canonical" href="([^"]+)"')
 def _pages(docs_dir):
     """(url, html path, data JSON path) for every indexable page."""
     yield SITE, os.path.join(docs_dir, "index.html"), os.path.join(docs_dir, "data", "frontpage.json")
-    for folder, data_dir in (("arenas", "buildings"), ("cities", "cities"), ("players", "players")):
+    for folder, data_dir in (("arenas", "buildings"), ("cities", "cities")):
         d = os.path.join(docs_dir, folder)
         for fn in sorted(os.listdir(d)):
             if not fn.endswith(".html"):
