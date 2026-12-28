@@ -1758,7 +1758,7 @@
 78610,Al Wood,Izod Center,East Rutherford,home,Regular Season,4,1,3,0.25,75,18.8,29,1983,1986
 78610,Al Wood,Kemper Arena,Kansas City,home,Regular Season,8,3,5,0.375,95,11.9,20,1982,1985
 78610,Al Wood,KeyArena,Seattle,home,Regular Season,39,23,16,0.59,427,10.9,25,1986,1987
-78610,Al Wood,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,34,17.0,18,1984,1984
+78610,Al Wood,Kingdome,Seattle,home,Playoffs,1,0,1,0.0,16,16.0,16,1984,1984
 78610,Al Wood,Kingdome,Seattle,home,Regular Season,85,51,34,0.6,1249,14.7,25,1982,1985
 78610,Al Wood,LA Memorial Sports Arena,Los Angeles,home,Regular Season,8,4,4,0.5,89,11.1,23,1985,1987
 78610,Al Wood,MECCA Arena,Milwaukee,home,Regular Season,6,2,4,0.333,45,7.5,14,1982,1987
@@ -1773,6 +1773,7 @@
 78610,Al Wood,Richfield Coliseum,Richfield,home,Regular Season,5,1,4,0.2,87,17.4,29,1982,1986
 78610,Al Wood,Salt Palace,Salt Lake City,home,Regular Season,11,2,9,0.182,153,13.9,32,1983,1987
 78610,Al Wood,San Diego Sports Arena,San Diego,home,Regular Season,54,17,37,0.315,586,10.9,27,1982,1984
+78610,Al Wood,Seattle Center Coliseum,Seattle,home,Playoffs,1,1,0,1.0,18,18.0,18,1984,1984
 78610,Al Wood,The Forum,Inglewood,home,Regular Season,15,2,13,0.133,187,12.5,35,1982,1987
 78610,Al Wood,The Omni,Atlanta,home,Regular Season,11,5,6,0.455,61,5.5,16,1982,1986
 78610,Al Wood,The Spectrum,Philadelphia,home,Regular Season,5,2,3,0.4,51,10.2,21,1982,1986
@@ -9171,7 +9172,6 @@
 76785,Bill Garnett,Izod Center,East Rutherford,home,Regular Season,6,0,6,0.0,35,5.8,12,1984,1986
 76785,Bill Garnett,Kemper Arena,Kansas City,home,Regular Season,7,3,4,0.429,41,5.9,8,1983,1985
 76785,Bill Garnett,KeyArena,Seattle,home,Regular Season,1,1,0,1.0,3,3.0,3,1986,1986
-76785,Bill Garnett,Kingdome,Seattle,home,Playoffs,1,0,1,0.0,2,2.0,2,1984,1984
 76785,Bill Garnett,Kingdome,Seattle,home,Regular Season,5,0,5,0.0,23,4.6,8,1983,1985
 76785,Bill Garnett,LA Memorial Sports Arena,Los Angeles,home,Regular Season,1,0,1,0.0,11,11.0,11,1985,1985
 76785,Bill Garnett,MECCA Arena,Milwaukee,home,Regular Season,8,1,7,0.125,34,4.2,8,1983,1986
@@ -9186,6 +9186,7 @@
 76785,Bill Garnett,Richfield Coliseum,Richfield,home,Regular Season,7,2,5,0.286,30,4.3,9,1983,1986
 76785,Bill Garnett,Salt Palace,Salt Lake City,home,Regular Season,8,3,5,0.375,53,6.6,12,1983,1986
 76785,Bill Garnett,San Diego Sports Arena,San Diego,home,Regular Season,5,4,1,0.8,13,2.6,4,1983,1984
+76785,Bill Garnett,Seattle Center Coliseum,Seattle,home,Playoffs,1,0,1,0.0,2,2.0,2,1984,1984
 76785,Bill Garnett,The Forum,Inglewood,home,Playoffs,3,0,3,0.0,32,10.7,14,1984,1984
 76785,Bill Garnett,The Forum,Inglewood,home,Regular Season,7,2,5,0.286,54,7.7,13,1983,1986
 76785,Bill Garnett,The Omni,Atlanta,home,Regular Season,6,0,6,0.0,21,3.5,7,1984,1986
@@ -10885,7 +10886,7 @@
 600005,Bob Lanier,Izod Center,East Rutherford,home,Playoffs,3,2,1,0.667,42,14.0,17,1984,1984
 600005,Bob Lanier,Izod Center,East Rutherford,home,Regular Season,6,5,1,0.833,76,12.7,20,1982,1984
 600005,Bob Lanier,Kemper Arena,Kansas City,home,Regular Season,12,6,6,0.5,210,17.5,34,1976,1984
-600005,Bob Lanier,Kingdome,Seattle,home,Playoffs,4,2,2,0.5,82,20.5,27,1980,1980
+600005,Bob Lanier,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,22,22.0,22,1980,1980
 600005,Bob Lanier,Kingdome,Seattle,home,Regular Season,4,2,2,0.5,56,14.0,23,1980,1984
 600005,Bob Lanier,Louisiana Superdome,New Orleans,home,Regular Season,7,3,4,0.429,183,26.1,37,1976,1979
 600005,Bob Lanier,MECCA Arena,Milwaukee,home,Playoffs,23,14,9,0.609,370,16.1,28,1976,1984
@@ -10904,7 +10905,7 @@
 600005,Bob Lanier,Rutgers Athletic Center,Piscataway,home,Regular Season,7,2,5,0.286,138,19.7,31,1978,1981
 600005,Bob Lanier,Salt Palace,Salt Lake City,home,Regular Season,4,3,1,0.75,55,13.8,20,1981,1984
 600005,Bob Lanier,San Diego Sports Arena,San Diego,home,Regular Season,10,5,5,0.5,136,13.6,22,1971,1984
-600005,Bob Lanier,Seattle Center Coliseum,Seattle,home,Playoffs,2,0,2,0.0,44,22.0,29,1975,1975
+600005,Bob Lanier,Seattle Center Coliseum,Seattle,home,Playoffs,5,1,4,0.2,104,20.8,29,1975,1980
 600005,Bob Lanier,Seattle Center Coliseum,Seattle,home,Regular Season,16,6,10,0.375,322,20.1,31,1971,1978
 600005,Bob Lanier,The Forum,Inglewood,home,Regular Season,23,9,14,0.391,393,17.1,37,1971,1984
 600005,Bob Lanier,The Omni,Atlanta,home,Playoffs,2,0,2,0.0,27,13.5,18,1984,1984
@@ -12258,7 +12259,7 @@
 76516,Brad Davis,Kemper Arena,Kansas City,home,Regular Season,15,4,11,0.267,140,9.3,21,1979,1985
 76516,Brad Davis,KeyArena,Seattle,home,Playoffs,2,0,2,0.0,16,8.0,10,1987,1987
 76516,Brad Davis,KeyArena,Seattle,home,Regular Season,14,7,7,0.5,81,5.8,16,1986,1992
-76516,Brad Davis,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,8,4.0,8,1984,1984
+76516,Brad Davis,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,8,8.0,8,1984,1984
 76516,Brad Davis,Kingdome,Seattle,home,Regular Season,12,2,10,0.167,113,9.4,19,1980,1985
 76516,Brad Davis,LA Memorial Sports Arena,Los Angeles,home,Regular Season,15,10,5,0.667,143,9.5,17,1985,1991
 76516,Brad Davis,Louisiana Superdome,New Orleans,home,Regular Season,2,2,0,1.0,4,2.0,2,1978,1979
@@ -12279,6 +12280,7 @@
 76516,Brad Davis,Salt Palace,Salt Lake City,home,Playoffs,2,1,1,0.5,34,17.0,26,1986,1986
 76516,Brad Davis,Salt Palace,Salt Lake City,home,Regular Season,36,10,26,0.278,278,7.7,25,1980,1991
 76516,Brad Davis,San Diego Sports Arena,San Diego,home,Regular Season,12,6,6,0.5,121,10.1,22,1979,1984
+76516,Brad Davis,Seattle Center Coliseum,Seattle,home,Playoffs,1,0,1,0.0,0,0.0,0,1984,1984
 76516,Brad Davis,Sleep Train Arena,Sacramento,home,Regular Season,6,1,5,0.167,29,4.8,8,1989,1991
 76516,Brad Davis,Target Center,Minneapolis,home,Regular Season,4,1,3,0.25,8,2.0,4,1991,1992
 76516,Brad Davis,The Forum,Inglewood,home,Playoffs,10,0,10,0.0,44,4.4,8,1984,1988
@@ -12293,9 +12295,9 @@
 77040,Brad Holland,Boston Garden,Boston,home,Regular Season,3,0,3,0.0,3,1.0,3,1981,1982
 77040,Brad Holland,Capital Centre,Landover,home,Regular Season,8,2,6,0.25,40,5.0,12,1981,1982
 77040,Brad Holland,Chicago Stadium,Chicago,home,Regular Season,3,3,0,1.0,3,1.0,2,1980,1981
+77040,Brad Holland,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,2,0,1.0,2,1.0,2,1980,1980
 77040,Brad Holland,HemisFair Arena,San Antonio,home,Regular Season,1,0,1,0.0,0,0.0,0,1981,1981
 77040,Brad Holland,Kemper Arena,Kansas City,home,Regular Season,2,2,0,1.0,4,2.0,4,1981,1981
-77040,Brad Holland,Kingdome,Seattle,home,Playoffs,2,2,0,1.0,2,1.0,2,1980,1980
 77040,Brad Holland,Kingdome,Seattle,home,Regular Season,2,2,0,1.0,12,6.0,10,1981,1981
 77040,Brad Holland,MECCA Arena,Milwaukee,home,Regular Season,3,1,2,0.333,11,3.7,7,1980,1982
 77040,Brad Holland,Madison Square Garden,New York,home,Regular Season,1,1,0,1.0,0,0.0,0,1981,1981
@@ -13965,7 +13967,7 @@
 78600,Brian Winters,Hofheinz Pavilion,Houston,home,Regular Season,1,0,1,0.0,4,4.0,4,1975,1975
 78600,Brian Winters,Izod Center,East Rutherford,home,Regular Season,4,3,1,0.75,65,16.2,19,1982,1983
 78600,Brian Winters,Kemper Arena,Kansas City,home,Regular Season,11,5,6,0.455,156,14.2,25,1976,1983
-78600,Brian Winters,Kingdome,Seattle,home,Playoffs,4,2,2,0.5,64,16.0,28,1980,1980
+78600,Brian Winters,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,11,11.0,11,1980,1980
 78600,Brian Winters,Kingdome,Seattle,home,Regular Season,8,2,6,0.25,92,11.5,26,1979,1983
 78600,Brian Winters,Louisiana Superdome,New Orleans,home,Regular Season,7,4,3,0.571,138,19.7,37,1976,1979
 78600,Brian Winters,MECCA Arena,Milwaukee,home,Playoffs,19,11,8,0.579,288,15.2,33,1976,1983
@@ -13984,6 +13986,7 @@
 78600,Brian Winters,Rutgers Athletic Center,Piscataway,home,Regular Season,7,3,4,0.429,89,12.7,19,1978,1981
 78600,Brian Winters,Salt Palace,Salt Lake City,home,Regular Season,5,4,1,0.8,55,11.0,18,1980,1983
 78600,Brian Winters,San Diego Sports Arena,San Diego,home,Regular Season,7,4,3,0.571,86,12.3,25,1979,1982
+78600,Brian Winters,Seattle Center Coliseum,Seattle,home,Playoffs,3,1,2,0.333,53,17.7,28,1980,1980
 78600,Brian Winters,Seattle Center Coliseum,Seattle,home,Regular Season,10,0,10,0.0,170,17.0,30,1975,1978
 78600,Brian Winters,The Forum,Inglewood,home,Regular Season,45,19,26,0.422,594,13.2,34,1975,1981
 78600,Brian Winters,The Omni,Atlanta,home,Regular Season,20,7,13,0.35,252,12.6,23,1975,1983
@@ -21386,7 +21389,7 @@
 77135,Clay Johnson,HemisFair Arena,San Antonio,home,Playoffs,4,4,0,1.0,4,1.0,2,1982,1983
 77135,Clay Johnson,HemisFair Arena,San Antonio,home,Regular Season,3,1,2,0.333,2,0.7,2,1983,1984
 77135,Clay Johnson,Kemper Arena,Kansas City,home,Regular Season,3,2,1,0.667,17,5.7,13,1983,1984
-77135,Clay Johnson,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,2,1.0,2,1984,1984
+77135,Clay Johnson,Kingdome,Seattle,home,Playoffs,1,0,1,0.0,0,0.0,0,1984,1984
 77135,Clay Johnson,Kingdome,Seattle,home,Regular Season,15,13,2,0.867,36,2.4,9,1983,1984
 77135,Clay Johnson,MECCA Arena,Milwaukee,home,Regular Season,1,1,0,1.0,1,1.0,1,1983,1983
 77135,Clay Johnson,Market Square Arena,Indianapolis,home,Regular Season,2,1,1,0.5,2,1.0,2,1983,1984
@@ -21398,6 +21401,7 @@
 77135,Clay Johnson,Richfield Coliseum,Richfield,home,Regular Season,2,1,1,0.5,3,1.5,3,1983,1984
 77135,Clay Johnson,Salt Palace,Salt Lake City,home,Regular Season,3,1,2,0.333,2,0.7,2,1983,1984
 77135,Clay Johnson,San Diego Sports Arena,San Diego,home,Regular Season,2,1,1,0.5,5,2.5,5,1983,1984
+77135,Clay Johnson,Seattle Center Coliseum,Seattle,home,Playoffs,1,1,0,1.0,2,2.0,2,1984,1984
 77135,Clay Johnson,The Forum,Inglewood,home,Playoffs,7,6,1,0.857,10,1.4,6,1982,1983
 77135,Clay Johnson,The Forum,Inglewood,home,Regular Season,30,25,5,0.833,124,4.1,14,1982,1983
 77135,Clay Johnson,The Omni,Atlanta,home,Regular Season,1,1,0,1.0,6,6.0,6,1983,1983
@@ -24444,7 +24448,7 @@
 107,Dale Ellis,Kemper Arena,Kansas City,home,Regular Season,6,2,4,0.333,36,6.0,20,1984,1985
 107,Dale Ellis,KeyArena,Seattle,home,Playoffs,19,10,9,0.526,345,18.2,43,1987,1998
 107,Dale Ellis,KeyArena,Seattle,home,Regular Season,237,172,65,0.726,4810,20.3,49,1986,1999
-107,Dale Ellis,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,4,2.0,4,1984,1984
+107,Dale Ellis,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,4,4.0,4,1984,1984
 107,Dale Ellis,Kingdome,Seattle,home,Regular Season,4,2,2,0.5,57,14.2,23,1984,1985
 107,Dale Ellis,LA Memorial Sports Arena,Los Angeles,home,Regular Season,26,13,13,0.5,466,17.9,41,1985,1998
 107,Dale Ellis,MECCA Arena,Milwaukee,home,Regular Season,5,0,5,0.0,87,17.4,26,1984,1988
@@ -24469,6 +24473,7 @@
 107,Dale Ellis,Salt Palace,Salt Lake City,home,Regular Season,16,4,12,0.25,315,19.7,46,1984,1991
 107,Dale Ellis,San Diego Sports Arena,San Diego,home,Regular Season,1,0,1,0.0,7,7.0,7,1984,1984
 107,Dale Ellis,San Jose Arena,San Jose,home,Regular Season,2,0,2,0.0,40,20.0,24,1997,1997
+107,Dale Ellis,Seattle Center Coliseum,Seattle,home,Playoffs,1,0,1,0.0,0,0.0,0,1984,1984
 107,Dale Ellis,SkyDome,Toronto,home,Regular Season,3,3,0,1.0,60,20.0,37,1996,1998
 107,Dale Ellis,Sleep Train Arena,Sacramento,home,Regular Season,23,11,12,0.478,362,15.7,43,1989,2000
 107,Dale Ellis,State Farm Arena,Atlanta,home,Regular Season,1,1,0,1.0,5,5.0,5,2000,2000
@@ -26148,7 +26153,7 @@
 78423,Danny Vranes,Izod Center,East Rutherford,home,Regular Season,9,4,5,0.444,33,3.7,9,1982,1988
 78423,Danny Vranes,Kemper Arena,Kansas City,home,Regular Season,10,6,4,0.6,39,3.9,10,1982,1985
 78423,Danny Vranes,KeyArena,Seattle,home,Regular Season,42,25,17,0.595,144,3.4,13,1986,1988
-78423,Danny Vranes,Kingdome,Seattle,home,Playoffs,6,2,4,0.333,17,2.8,10,1982,1984
+78423,Danny Vranes,Kingdome,Seattle,home,Playoffs,5,1,4,0.2,10,2.0,10,1982,1984
 78423,Danny Vranes,Kingdome,Seattle,home,Regular Season,158,111,47,0.703,1059,6.7,24,1982,1985
 78423,Danny Vranes,LA Memorial Sports Arena,Los Angeles,home,Regular Season,7,3,4,0.429,23,3.3,7,1985,1988
 78423,Danny Vranes,MECCA Arena,Milwaukee,home,Playoffs,2,1,1,0.5,0,0.0,0,1987,1987
@@ -26165,6 +26170,7 @@
 78423,Danny Vranes,Richfield Coliseum,Richfield,home,Regular Season,7,3,4,0.429,26,3.7,11,1982,1988
 78423,Danny Vranes,Salt Palace,Salt Lake City,home,Regular Season,13,8,5,0.615,47,3.6,10,1982,1988
 78423,Danny Vranes,San Diego Sports Arena,San Diego,home,Regular Season,9,6,3,0.667,59,6.6,11,1982,1984
+78423,Danny Vranes,Seattle Center Coliseum,Seattle,home,Playoffs,1,1,0,1.0,7,7.0,7,1984,1984
 78423,Danny Vranes,The Forum,Inglewood,home,Regular Season,17,3,14,0.176,89,5.2,22,1982,1988
 78423,Danny Vranes,The Omni,Atlanta,home,Regular Season,8,2,6,0.25,35,4.4,16,1982,1988
 78423,Danny Vranes,The Spectrum,Philadelphia,home,Regular Season,56,38,18,0.679,158,2.8,15,1982,1988
@@ -27811,7 +27817,7 @@
 77586,Dave Meyers,Cobo Arena,Detroit,home,Regular Season,7,2,5,0.286,61,8.7,19,1976,1978
 77586,Dave Meyers,HemisFair Arena,San Antonio,home,Regular Season,5,2,3,0.4,74,14.8,18,1977,1980
 77586,Dave Meyers,Kemper Arena,Kansas City,home,Regular Season,6,3,3,0.5,74,12.3,18,1976,1978
-77586,Dave Meyers,Kingdome,Seattle,home,Playoffs,4,2,2,0.5,46,11.5,20,1980,1980
+77586,Dave Meyers,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,4,4.0,4,1980,1980
 77586,Dave Meyers,Kingdome,Seattle,home,Regular Season,3,1,2,0.333,13,4.3,6,1980,1980
 77586,Dave Meyers,Louisiana Superdome,New Orleans,home,Regular Season,4,2,2,0.5,53,13.2,28,1976,1978
 77586,Dave Meyers,MECCA Arena,Milwaukee,home,Playoffs,9,5,4,0.556,76,8.4,14,1976,1980
@@ -27829,6 +27835,7 @@
 77586,Dave Meyers,Rutgers Athletic Center,Piscataway,home,Regular Season,3,2,1,0.667,57,19.0,29,1978,1980
 77586,Dave Meyers,Salt Palace,Salt Lake City,home,Regular Season,2,2,0,1.0,21,10.5,13,1980,1980
 77586,Dave Meyers,San Diego Sports Arena,San Diego,home,Regular Season,3,2,1,0.667,26,8.7,12,1980,1980
+77586,Dave Meyers,Seattle Center Coliseum,Seattle,home,Playoffs,3,1,2,0.333,42,14.0,20,1980,1980
 77586,Dave Meyers,Seattle Center Coliseum,Seattle,home,Regular Season,6,1,5,0.167,68,11.3,20,1976,1978
 77586,Dave Meyers,The Forum,Inglewood,home,Regular Season,9,2,7,0.222,100,11.1,21,1976,1980
 77586,Dave Meyers,The Omni,Atlanta,home,Regular Season,6,2,4,0.333,49,8.2,18,1976,1980
@@ -30328,12 +30335,13 @@
 77141,Dennis Johnson,Chicago Stadium,Chicago,home,Playoffs,2,2,0,1.0,40,20.0,24,1986,1987
 77141,Dennis Johnson,Chicago Stadium,Chicago,home,Regular Season,27,18,9,0.667,417,15.4,30,1977,1990
 77141,Dennis Johnson,Cobo Arena,Detroit,home,Regular Season,4,2,2,0.5,61,15.2,20,1977,1978
+77141,Dennis Johnson,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,0,2,0.0,36,18.0,18,1980,1980
 77141,Dennis Johnson,HemisFair Arena,San Antonio,home,Regular Season,21,11,10,0.524,276,13.1,27,1977,1990
 77141,Dennis Johnson,Izod Center,East Rutherford,home,Regular Season,22,13,9,0.591,287,13.0,26,1982,1990
 77141,Dennis Johnson,Kemper Arena,Kansas City,home,Playoffs,3,1,2,0.333,52,17.3,19,1981,1981
 77141,Dennis Johnson,Kemper Arena,Kansas City,home,Regular Season,15,7,8,0.467,205,13.7,22,1977,1985
 77141,Dennis Johnson,KeyArena,Seattle,home,Regular Season,5,3,2,0.6,40,8.0,10,1986,1990
-77141,Dennis Johnson,Kingdome,Seattle,home,Playoffs,15,9,6,0.6,284,18.9,33,1978,1980
+77141,Dennis Johnson,Kingdome,Seattle,home,Playoffs,10,7,3,0.7,200,20.0,33,1978,1980
 77141,Dennis Johnson,Kingdome,Seattle,home,Regular Season,92,70,22,0.761,1630,17.7,36,1979,1985
 77141,Dennis Johnson,LA Memorial Sports Arena,Los Angeles,home,Regular Season,6,6,0,1.0,95,15.8,25,1985,1990
 77141,Dennis Johnson,Louisiana Superdome,New Orleans,home,Regular Season,5,2,3,0.4,46,9.2,23,1977,1979
@@ -30358,7 +30366,7 @@
 77141,Dennis Johnson,Rutgers Athletic Center,Piscataway,home,Regular Season,6,5,1,0.833,89,14.8,29,1978,1981
 77141,Dennis Johnson,Salt Palace,Salt Lake City,home,Regular Season,16,10,6,0.625,208,13.0,25,1980,1990
 77141,Dennis Johnson,San Diego Sports Arena,San Diego,home,Regular Season,15,7,8,0.467,258,17.2,28,1979,1984
-77141,Dennis Johnson,Seattle Center Coliseum,Seattle,home,Playoffs,14,13,1,0.929,242,17.3,32,1978,1979
+77141,Dennis Johnson,Seattle Center Coliseum,Seattle,home,Playoffs,17,15,2,0.882,290,17.1,32,1978,1980
 77141,Dennis Johnson,Seattle Center Coliseum,Seattle,home,Regular Season,81,57,24,0.704,923,11.4,24,1977,1978
 77141,Dennis Johnson,Sleep Train Arena,Sacramento,home,Regular Season,2,2,0,1.0,10,5.0,6,1989,1990
 77141,Dennis Johnson,The Forum,Inglewood,home,Playoffs,17,4,13,0.235,323,19.0,33,1978,1987
@@ -30899,7 +30907,7 @@
 157,Derek Harper,Kemper Arena,Kansas City,home,Regular Season,6,2,4,0.333,32,5.3,12,1984,1985
 157,Derek Harper,KeyArena,Seattle,home,Playoffs,2,0,2,0.0,35,17.5,30,1987,1987
 157,Derek Harper,KeyArena,Seattle,home,Regular Season,24,12,12,0.5,289,12.0,25,1986,1999
-157,Derek Harper,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,9,4.5,6,1984,1984
+157,Derek Harper,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,3,3.0,3,1984,1984
 157,Derek Harper,Kingdome,Seattle,home,Regular Season,5,2,3,0.4,56,11.2,17,1984,1985
 157,Derek Harper,LA Memorial Sports Arena,Los Angeles,home,Regular Season,27,16,11,0.593,339,12.6,30,1985,1999
 157,Derek Harper,MECCA Arena,Milwaukee,home,Regular Season,5,2,3,0.4,64,12.8,22,1984,1988
@@ -30926,6 +30934,7 @@
 157,Derek Harper,Salt Palace,Salt Lake City,home,Regular Season,22,7,15,0.318,285,13.0,34,1984,1991
 157,Derek Harper,San Diego Sports Arena,San Diego,home,Regular Season,3,2,1,0.667,14,4.7,10,1984,1984
 157,Derek Harper,San Jose Arena,San Jose,home,Regular Season,2,0,2,0.0,25,12.5,19,1997,1997
+157,Derek Harper,Seattle Center Coliseum,Seattle,home,Playoffs,1,0,1,0.0,6,6.0,6,1984,1984
 157,Derek Harper,SkyDome,Toronto,home,Regular Season,5,4,1,0.8,58,11.6,20,1996,1998
 157,Derek Harper,Sleep Train Arena,Sacramento,home,Regular Season,16,5,11,0.312,185,11.6,24,1989,1999
 157,Derek Harper,TD Garden,Boston,home,Regular Season,4,3,1,0.75,60,15.0,19,1996,1998
@@ -37990,7 +37999,7 @@
 78378,Elston Turner,Izod Center,East Rutherford,home,Regular Season,9,3,6,0.333,22,2.4,12,1982,1989
 78378,Elston Turner,Kemper Arena,Kansas City,home,Regular Season,10,3,7,0.3,50,5.0,11,1982,1985
 78378,Elston Turner,KeyArena,Seattle,home,Regular Season,4,0,4,0.0,4,1.0,2,1986,1989
-78378,Elston Turner,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,0,0.0,0,1984,1984
+78378,Elston Turner,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,0,0.0,0,1984,1984
 78378,Elston Turner,Kingdome,Seattle,home,Regular Season,9,2,7,0.222,59,6.6,17,1982,1985
 78378,Elston Turner,LA Memorial Sports Arena,Los Angeles,home,Regular Season,9,4,5,0.444,32,3.6,12,1985,1989
 78378,Elston Turner,MECCA Arena,Milwaukee,home,Regular Season,8,4,4,0.5,48,6.0,14,1982,1988
@@ -38010,6 +38019,7 @@
 78378,Elston Turner,Salt Palace,Salt Lake City,home,Playoffs,2,1,1,0.5,3,1.5,2,1985,1985
 78378,Elston Turner,Salt Palace,Salt Lake City,home,Regular Season,15,2,13,0.133,65,4.3,10,1982,1989
 78378,Elston Turner,San Diego Sports Arena,San Diego,home,Regular Season,7,5,2,0.714,36,5.1,13,1982,1984
+78378,Elston Turner,Seattle Center Coliseum,Seattle,home,Playoffs,1,0,1,0.0,0,0.0,0,1984,1984
 78378,Elston Turner,Sleep Train Arena,Sacramento,home,Regular Season,2,1,1,0.5,15,7.5,8,1989,1989
 78378,Elston Turner,The Forum,Inglewood,home,Playoffs,6,1,5,0.167,48,8.0,18,1984,1985
 78378,Elston Turner,The Forum,Inglewood,home,Regular Season,14,5,9,0.357,90,6.4,13,1982,1989
@@ -40799,12 +40809,13 @@
 76272,Fred Brown,Cleveland Arena,Cleveland,home,Regular Season,2,0,2,0.0,14,7.0,14,1973,1973
 76272,Fred Brown,Cobo Arena,Detroit,home,Playoffs,1,0,1,0.0,30,30.0,30,1975,1975
 76272,Fred Brown,Cobo Arena,Detroit,home,Regular Season,14,6,8,0.429,279,19.9,34,1973,1978
+76272,Fred Brown,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,0,2,0.0,9,4.5,8,1980,1980
 76272,Fred Brown,HemisFair Arena,San Antonio,home,Playoffs,2,0,2,0.0,20,10.0,14,1982,1982
 76272,Fred Brown,HemisFair Arena,San Antonio,home,Regular Season,16,3,13,0.188,189,11.8,24,1977,1984
 76272,Fred Brown,Hofheinz Pavilion,Houston,home,Regular Season,6,4,2,0.667,141,23.5,36,1973,1975
 76272,Fred Brown,Izod Center,East Rutherford,home,Regular Season,3,1,2,0.333,19,6.3,12,1982,1984
 76272,Fred Brown,Kemper Arena,Kansas City,home,Regular Season,17,10,7,0.588,224,13.2,31,1976,1984
-76272,Fred Brown,Kingdome,Seattle,home,Playoffs,23,13,10,0.565,256,11.1,25,1978,1984
+76272,Fred Brown,Kingdome,Seattle,home,Playoffs,17,10,7,0.588,198,11.6,25,1978,1984
 76272,Fred Brown,Kingdome,Seattle,home,Regular Season,234,168,66,0.718,3001,12.8,28,1979,1984
 76272,Fred Brown,Louisiana Superdome,New Orleans,home,Regular Season,7,3,4,0.429,147,21.0,41,1976,1979
 76272,Fred Brown,MECCA Arena,Milwaukee,home,Playoffs,3,2,1,0.667,35,11.7,15,1980,1980
@@ -40826,7 +40837,7 @@
 76272,Fred Brown,Rutgers Athletic Center,Piscataway,home,Regular Season,6,4,2,0.667,55,9.2,14,1978,1981
 76272,Fred Brown,Salt Palace,Salt Lake City,home,Regular Season,12,10,2,0.833,122,10.2,27,1980,1984
 76272,Fred Brown,San Diego Sports Arena,San Diego,home,Regular Season,16,6,10,0.375,132,8.2,17,1979,1984
-76272,Fred Brown,Seattle Center Coliseum,Seattle,home,Playoffs,21,18,3,0.857,432,20.6,45,1975,1979
+76272,Fred Brown,Seattle Center Coliseum,Seattle,home,Playoffs,25,21,4,0.84,481,19.2,45,1975,1984
 76272,Fred Brown,Seattle Center Coliseum,Seattle,home,Regular Season,247,153,94,0.619,4008,16.2,37,1972,1978
 76272,Fred Brown,The Forum,Inglewood,home,Playoffs,6,2,4,0.333,90,15.0,34,1978,1980
 76272,Fred Brown,The Forum,Inglewood,home,Regular Season,33,9,24,0.273,451,13.7,37,1972,1984
@@ -45624,12 +45635,13 @@
 78549,Gus Williams,Chicago Stadium,Chicago,home,Regular Season,19,10,9,0.526,295,15.5,33,1976,1987
 78549,Gus Williams,Cobo Arena,Detroit,home,Playoffs,4,3,1,0.75,33,8.2,16,1976,1977
 78549,Gus Williams,Cobo Arena,Detroit,home,Regular Season,6,3,3,0.5,95,15.8,37,1976,1978
+78549,Gus Williams,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,0,2,0.0,48,24.0,25,1980,1980
 78549,Gus Williams,HemisFair Arena,San Antonio,home,Playoffs,2,0,2,0.0,58,29.0,33,1982,1982
 78549,Gus Williams,HemisFair Arena,San Antonio,home,Regular Season,17,4,13,0.235,278,16.4,28,1977,1986
 78549,Gus Williams,Izod Center,East Rutherford,home,Regular Season,9,3,6,0.333,189,21.0,33,1982,1987
 78549,Gus Williams,Kemper Arena,Kansas City,home,Regular Season,17,10,7,0.588,363,21.4,37,1976,1985
 78549,Gus Williams,KeyArena,Seattle,home,Regular Season,2,1,1,0.5,13,6.5,9,1986,1987
-78549,Gus Williams,Kingdome,Seattle,home,Playoffs,23,13,10,0.565,582,25.3,38,1978,1984
+78549,Gus Williams,Kingdome,Seattle,home,Playoffs,17,10,7,0.588,435,25.6,38,1978,1984
 78549,Gus Williams,Kingdome,Seattle,home,Regular Season,202,153,49,0.757,4030,20.0,42,1979,1985
 78549,Gus Williams,LA Memorial Sports Arena,Los Angeles,home,Regular Season,3,2,1,0.667,20,6.7,12,1985,1987
 78549,Gus Williams,Louisiana Superdome,New Orleans,home,Regular Season,6,2,4,0.333,68,11.3,20,1976,1979
@@ -45652,7 +45664,7 @@
 78549,Gus Williams,Rutgers Athletic Center,Piscataway,home,Regular Season,5,4,1,0.8,141,28.2,38,1978,1980
 78549,Gus Williams,Salt Palace,Salt Lake City,home,Regular Season,12,9,3,0.75,218,18.2,33,1980,1986
 78549,Gus Williams,San Diego Sports Arena,San Diego,home,Regular Season,14,7,7,0.5,301,21.5,41,1979,1984
-78549,Gus Williams,Seattle Center Coliseum,Seattle,home,Playoffs,14,13,1,0.929,272,19.4,36,1978,1979
+78549,Gus Williams,Seattle Center Coliseum,Seattle,home,Playoffs,18,16,2,0.889,371,20.6,36,1978,1984
 78549,Gus Williams,Seattle Center Coliseum,Seattle,home,Regular Season,45,31,14,0.689,772,17.2,36,1976,1978
 78549,Gus Williams,The Forum,Inglewood,home,Playoffs,10,2,8,0.2,193,19.3,30,1977,1980
 78549,Gus Williams,The Forum,Inglewood,home,Regular Season,21,6,15,0.286,381,18.1,31,1976,1986
@@ -46377,7 +46389,6 @@
 76365,Harvey Catchings,Izod Center,East Rutherford,home,Playoffs,1,1,0,1.0,3,3.0,3,1984,1984
 76365,Harvey Catchings,Izod Center,East Rutherford,home,Regular Season,9,6,3,0.667,35,3.9,9,1982,1985
 76365,Harvey Catchings,Kemper Arena,Kansas City,home,Regular Season,13,5,8,0.385,42,3.2,8,1976,1985
-76365,Harvey Catchings,Kingdome,Seattle,home,Playoffs,3,1,2,0.333,2,0.7,2,1980,1980
 76365,Harvey Catchings,Kingdome,Seattle,home,Regular Season,10,2,8,0.2,23,2.3,6,1980,1985
 76365,Harvey Catchings,LA Memorial Sports Arena,Los Angeles,home,Regular Season,32,14,18,0.438,89,2.8,8,1985,1985
 76365,Harvey Catchings,Louisiana Superdome,New Orleans,home,Regular Season,3,1,2,0.333,12,4.0,9,1976,1979
@@ -46399,6 +46410,7 @@
 76365,Harvey Catchings,Rutgers Athletic Center,Piscataway,home,Regular Season,23,16,7,0.696,121,5.3,15,1978,1981
 76365,Harvey Catchings,Salt Palace,Salt Lake City,home,Regular Season,9,6,3,0.667,27,3.0,7,1980,1985
 76365,Harvey Catchings,San Diego Sports Arena,San Diego,home,Regular Season,9,6,3,0.667,42,4.7,10,1979,1984
+76365,Harvey Catchings,Seattle Center Coliseum,Seattle,home,Playoffs,3,1,2,0.333,2,0.7,2,1980,1980
 76365,Harvey Catchings,Seattle Center Coliseum,Seattle,home,Regular Season,4,0,4,0.0,18,4.5,13,1975,1977
 76365,Harvey Catchings,The Forum,Inglewood,home,Regular Season,14,3,11,0.214,32,2.3,6,1976,1985
 76365,Harvey Catchings,The Omni,Atlanta,home,Regular Season,18,8,10,0.444,53,2.9,8,1975,1985
@@ -49976,13 +49988,14 @@
 78149,Jack Sikma,Chicago Stadium,Chicago,home,Playoffs,2,0,2,0.0,11,5.5,6,1990,1990
 78149,Jack Sikma,Chicago Stadium,Chicago,home,Regular Season,25,9,16,0.36,305,12.2,26,1978,1991
 78149,Jack Sikma,Cobo Arena,Detroit,home,Regular Season,2,1,1,0.5,23,11.5,20,1978,1978
+78149,Jack Sikma,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,0,2,0.0,23,11.5,13,1980,1980
 78149,Jack Sikma,HemisFair Arena,San Antonio,home,Playoffs,2,0,2,0.0,34,17.0,20,1982,1982
 78149,Jack Sikma,HemisFair Arena,San Antonio,home,Regular Season,24,5,19,0.208,454,18.9,29,1978,1991
 78149,Jack Sikma,Hubert H. Humphrey Metrodome,Minneapolis,home,Regular Season,1,1,0,1.0,15,15.0,15,1990,1990
 78149,Jack Sikma,Izod Center,East Rutherford,home,Regular Season,16,7,9,0.438,195,12.2,24,1982,1991
 78149,Jack Sikma,Kemper Arena,Kansas City,home,Regular Season,15,9,6,0.6,275,18.3,31,1978,1985
 78149,Jack Sikma,KeyArena,Seattle,home,Regular Season,46,26,20,0.565,813,17.7,32,1986,1991
-78149,Jack Sikma,Kingdome,Seattle,home,Playoffs,23,13,10,0.565,404,17.6,33,1978,1984
+78149,Jack Sikma,Kingdome,Seattle,home,Playoffs,17,10,7,0.588,321,18.9,33,1978,1984
 78149,Jack Sikma,Kingdome,Seattle,home,Regular Season,277,196,81,0.708,5024,18.1,39,1979,1985
 78149,Jack Sikma,LA Memorial Sports Arena,Los Angeles,home,Regular Season,11,6,5,0.545,194,17.6,29,1985,1991
 78149,Jack Sikma,Louisiana Superdome,New Orleans,home,Regular Season,3,1,2,0.333,44,14.7,16,1978,1979
@@ -50004,7 +50017,7 @@
 78149,Jack Sikma,Rutgers Athletic Center,Piscataway,home,Regular Season,6,4,2,0.667,91,15.2,28,1978,1981
 78149,Jack Sikma,Salt Palace,Salt Lake City,home,Regular Season,22,13,9,0.591,385,17.5,31,1980,1991
 78149,Jack Sikma,San Diego Sports Arena,San Diego,home,Regular Season,17,7,10,0.412,348,20.5,31,1979,1984
-78149,Jack Sikma,Seattle Center Coliseum,Seattle,home,Playoffs,14,13,1,0.929,202,14.4,28,1978,1979
+78149,Jack Sikma,Seattle Center Coliseum,Seattle,home,Playoffs,18,16,2,0.889,262,14.6,28,1978,1984
 78149,Jack Sikma,Seattle Center Coliseum,Seattle,home,Regular Season,41,31,10,0.756,446,10.9,28,1978,1978
 78149,Jack Sikma,Sleep Train Arena,Sacramento,home,Regular Season,3,1,2,0.333,33,11.0,16,1989,1991
 78149,Jack Sikma,Target Center,Minneapolis,home,Regular Season,1,0,1,0.0,8,8.0,8,1991,1991
@@ -51452,13 +51465,14 @@
 78532,Jamaal Wilkes,Chicago Stadium,Chicago,home,Regular Season,17,11,6,0.647,307,18.1,28,1975,1984
 78532,Jamaal Wilkes,Cobo Arena,Detroit,home,Playoffs,4,3,1,0.75,48,12.0,18,1976,1977
 78532,Jamaal Wilkes,Cobo Arena,Detroit,home,Regular Season,7,3,4,0.429,97,13.9,19,1975,1978
+78532,Jamaal Wilkes,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,2,0,1.0,45,22.5,24,1980,1980
 78532,Jamaal Wilkes,HemisFair Arena,San Antonio,home,Playoffs,5,5,0,1.0,93,18.6,26,1982,1983
 78532,Jamaal Wilkes,HemisFair Arena,San Antonio,home,Regular Season,16,3,13,0.188,297,18.6,29,1977,1985
 78532,Jamaal Wilkes,Hofheinz Pavilion,Houston,home,Regular Season,2,1,1,0.5,27,13.5,17,1975,1975
 78532,Jamaal Wilkes,Izod Center,East Rutherford,home,Regular Season,4,1,3,0.25,48,12.0,17,1982,1985
 78532,Jamaal Wilkes,Kemper Arena,Kansas City,home,Regular Season,18,10,8,0.556,354,19.7,31,1976,1984
 78532,Jamaal Wilkes,KeyArena,Seattle,home,Regular Season,1,0,1,0.0,8,8.0,8,1986,1986
-78532,Jamaal Wilkes,Kingdome,Seattle,home,Playoffs,4,2,2,0.5,66,16.5,24,1979,1980
+78532,Jamaal Wilkes,Kingdome,Seattle,home,Playoffs,2,0,2,0.0,21,10.5,11,1979,1979
 78532,Jamaal Wilkes,Kingdome,Seattle,home,Regular Season,17,10,7,0.588,304,17.9,24,1979,1985
 78532,Jamaal Wilkes,LA Memorial Sports Arena,Los Angeles,home,Regular Season,8,6,2,0.75,53,6.6,15,1985,1986
 78532,Jamaal Wilkes,Louisiana Superdome,New Orleans,home,Regular Season,7,2,5,0.286,104,14.9,26,1976,1979
@@ -51915,12 +51929,13 @@
 76085,James Bailey,Capital Centre,Landover,home,Playoffs,1,0,1,0.0,2,2.0,2,1982,1982
 76085,James Bailey,Capital Centre,Landover,home,Regular Season,15,4,11,0.267,135,9.0,23,1980,1988
 76085,James Bailey,Chicago Stadium,Chicago,home,Regular Season,15,6,9,0.4,131,8.7,24,1980,1987
+76085,James Bailey,Hec Edmundson Pavilion,Seattle,home,Playoffs,1,0,1,0.0,4,4.0,4,1980,1980
 76085,James Bailey,HemisFair Arena,San Antonio,home,Regular Season,16,0,16,0.0,148,9.2,28,1980,1988
 76085,James Bailey,Izod Center,East Rutherford,home,Playoffs,1,0,1,0.0,2,2.0,2,1982,1982
 76085,James Bailey,Izod Center,East Rutherford,home,Regular Season,60,31,29,0.517,539,9.0,35,1982,1988
 76085,James Bailey,Kemper Arena,Kansas City,home,Regular Season,9,2,7,0.222,83,9.2,24,1981,1985
 76085,James Bailey,KeyArena,Seattle,home,Regular Season,2,0,2,0.0,3,1.5,2,1988,1988
-76085,James Bailey,Kingdome,Seattle,home,Playoffs,6,3,3,0.5,31,5.2,13,1980,1980
+76085,James Bailey,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,19,9.5,13,1980,1980
 76085,James Bailey,Kingdome,Seattle,home,Regular Season,86,55,31,0.64,863,10.0,26,1980,1985
 76085,James Bailey,LA Memorial Sports Arena,Los Angeles,home,Regular Season,5,2,3,0.4,20,4.0,6,1985,1988
 76085,James Bailey,MECCA Arena,Milwaukee,home,Playoffs,3,2,1,0.667,16,5.3,7,1980,1980
@@ -51938,6 +51953,7 @@
 76085,James Bailey,Rutgers Athletic Center,Piscataway,home,Regular Season,2,1,1,0.5,20,10.0,15,1980,1981
 76085,James Bailey,Salt Palace,Salt Lake City,home,Regular Season,16,4,12,0.25,192,12.0,27,1980,1988
 76085,James Bailey,San Diego Sports Arena,San Diego,home,Regular Season,11,2,9,0.182,85,7.7,19,1980,1984
+76085,James Bailey,Seattle Center Coliseum,Seattle,home,Playoffs,3,2,1,0.667,8,2.7,4,1980,1980
 76085,James Bailey,The Forum,Inglewood,home,Playoffs,2,1,1,0.5,8,4.0,6,1980,1980
 76085,James Bailey,The Forum,Inglewood,home,Regular Season,16,2,14,0.125,128,8.0,26,1980,1988
 76085,James Bailey,The Omni,Atlanta,home,Regular Season,12,3,9,0.25,112,9.3,27,1980,1988
@@ -54852,7 +54868,7 @@
 78418,Jay Vincent,Kemper Arena,Kansas City,home,Regular Season,11,5,6,0.455,173,15.7,28,1982,1985
 78418,Jay Vincent,KeyArena,Seattle,home,Playoffs,2,1,1,0.5,52,26.0,28,1988,1988
 78418,Jay Vincent,KeyArena,Seattle,home,Regular Season,6,3,3,0.5,71,11.8,31,1986,1989
-78418,Jay Vincent,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,37,18.5,21,1984,1984
+78418,Jay Vincent,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,21,21.0,21,1984,1984
 78418,Jay Vincent,Kingdome,Seattle,home,Regular Season,8,1,7,0.125,118,14.8,22,1982,1985
 78418,Jay Vincent,LA Memorial Sports Arena,Los Angeles,home,Regular Season,9,6,3,0.667,146,16.2,24,1985,1990
 78418,Jay Vincent,MECCA Arena,Milwaukee,home,Regular Season,7,1,6,0.143,93,13.3,23,1982,1988
@@ -54872,6 +54888,7 @@
 78418,Jay Vincent,Salt Palace,Salt Lake City,home,Playoffs,2,1,1,0.5,18,9.0,14,1986,1986
 78418,Jay Vincent,Salt Palace,Salt Lake City,home,Regular Season,16,6,10,0.375,234,14.6,26,1982,1989
 78418,Jay Vincent,San Diego Sports Arena,San Diego,home,Regular Season,8,6,2,0.75,143,17.9,33,1982,1984
+78418,Jay Vincent,Seattle Center Coliseum,Seattle,home,Playoffs,1,0,1,0.0,16,16.0,16,1984,1984
 78418,Jay Vincent,The Forum,Inglewood,home,Playoffs,8,2,6,0.25,72,9.0,18,1984,1990
 78418,Jay Vincent,The Forum,Inglewood,home,Regular Season,31,22,9,0.71,279,9.0,22,1982,1990
 78418,Jay Vincent,The Omni,Atlanta,home,Regular Season,9,3,6,0.333,130,14.4,30,1982,1990
@@ -57940,11 +57957,11 @@
 76392,Jim Chones,Capital Centre,Landover,home,Regular Season,45,19,26,0.422,296,6.6,20,1975,1982
 76392,Jim Chones,Chicago Stadium,Chicago,home,Regular Season,17,9,8,0.529,180,10.6,23,1975,1982
 76392,Jim Chones,Cobo Arena,Detroit,home,Regular Season,7,2,5,0.286,111,15.9,24,1975,1978
+76392,Jim Chones,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,2,0,1.0,6,3.0,4,1980,1980
 76392,Jim Chones,HemisFair Arena,San Antonio,home,Regular Season,10,2,8,0.2,117,11.7,22,1977,1982
 76392,Jim Chones,Hofheinz Pavilion,Houston,home,Regular Season,3,0,3,0.0,56,18.7,22,1975,1975
 76392,Jim Chones,Izod Center,East Rutherford,home,Regular Season,1,1,0,1.0,2,2.0,2,1982,1982
 76392,Jim Chones,Kemper Arena,Kansas City,home,Regular Season,11,6,5,0.545,102,9.3,16,1976,1982
-76392,Jim Chones,Kingdome,Seattle,home,Playoffs,2,2,0,1.0,6,3.0,4,1980,1980
 76392,Jim Chones,Kingdome,Seattle,home,Regular Season,9,5,4,0.556,91,10.1,22,1979,1982
 76392,Jim Chones,Louisiana Superdome,New Orleans,home,Regular Season,10,5,5,0.5,145,14.5,20,1976,1979
 76392,Jim Chones,MECCA Arena,Milwaukee,home,Regular Season,17,9,8,0.529,200,11.8,21,1975,1982
@@ -61147,12 +61164,13 @@
 77152,John Johnson,Cleveland Arena,Cleveland,home,Regular Season,114,41,73,0.36,1952,17.1,40,1971,1973
 77152,John Johnson,Cobo Arena,Detroit,home,Regular Season,14,3,11,0.214,139,9.9,20,1971,1978
 77152,John Johnson,Cow Palace,San Francisco,home,Regular Season,1,0,1,0.0,2,2.0,2,1971,1971
+77152,John Johnson,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,0,2,0.0,27,13.5,19,1980,1980
 77152,John Johnson,HemisFair Arena,San Antonio,home,Playoffs,2,0,2,0.0,19,9.5,15,1982,1982
 77152,John Johnson,HemisFair Arena,San Antonio,home,Regular Season,9,2,7,0.222,94,10.4,18,1977,1981
 77152,John Johnson,Hofheinz Pavilion,Houston,home,Regular Season,9,5,4,0.556,163,18.1,28,1972,1975
 77152,John Johnson,Izod Center,East Rutherford,home,Regular Season,1,1,0,1.0,0,0.0,0,1982,1982
 77152,John Johnson,Kemper Arena,Kansas City,home,Regular Season,11,4,7,0.364,103,9.4,26,1976,1982
-77152,John Johnson,Kingdome,Seattle,home,Playoffs,19,11,8,0.579,208,10.9,21,1978,1982
+77152,John Johnson,Kingdome,Seattle,home,Playoffs,14,9,5,0.643,148,10.6,21,1978,1982
 77152,John Johnson,Kingdome,Seattle,home,Regular Season,126,90,36,0.714,1409,11.2,24,1979,1982
 77152,John Johnson,Louisiana Superdome,New Orleans,home,Regular Season,6,2,4,0.333,42,7.0,12,1976,1979
 77152,John Johnson,MECCA Arena,Milwaukee,home,Playoffs,3,2,1,0.667,31,10.3,14,1980,1980
@@ -61172,7 +61190,7 @@
 77152,John Johnson,Rutgers Athletic Center,Piscataway,home,Regular Season,6,4,2,0.667,53,8.8,13,1978,1981
 77152,John Johnson,Salt Palace,Salt Lake City,home,Regular Season,6,5,1,0.833,55,9.2,11,1980,1981
 77152,John Johnson,San Diego Sports Arena,San Diego,home,Regular Season,11,2,9,0.182,149,13.5,20,1971,1982
-77152,John Johnson,Seattle Center Coliseum,Seattle,home,Playoffs,14,13,1,0.929,152,10.9,20,1978,1979
+77152,John Johnson,Seattle Center Coliseum,Seattle,home,Playoffs,17,15,2,0.882,185,10.9,20,1978,1980
 77152,John Johnson,Seattle Center Coliseum,Seattle,home,Regular Season,51,32,19,0.627,609,11.9,24,1971,1978
 77152,John Johnson,The Forum,Inglewood,home,Playoffs,6,2,4,0.333,82,13.7,20,1978,1980
 77152,John Johnson,The Forum,Inglewood,home,Regular Season,24,5,19,0.208,239,10.0,27,1971,1981
@@ -63207,7 +63225,7 @@
 78279,Jon Sundvold,Izod Center,East Rutherford,home,Regular Season,8,3,5,0.375,22,2.8,10,1985,1992
 78279,Jon Sundvold,Kemper Arena,Kansas City,home,Regular Season,5,3,2,0.6,43,8.6,18,1984,1985
 78279,Jon Sundvold,KeyArena,Seattle,home,Regular Season,10,1,9,0.1,97,9.7,23,1986,1991
-78279,Jon Sundvold,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,4,2.0,2,1984,1984
+78279,Jon Sundvold,Kingdome,Seattle,home,Playoffs,1,0,1,0.0,2,2.0,2,1984,1984
 78279,Jon Sundvold,Kingdome,Seattle,home,Regular Season,71,45,26,0.634,415,5.8,19,1984,1985
 78279,Jon Sundvold,LA Memorial Sports Arena,Los Angeles,home,Regular Season,11,9,2,0.818,114,10.4,23,1985,1989
 78279,Jon Sundvold,MECCA Arena,Milwaukee,home,Regular Season,5,0,5,0.0,38,7.6,12,1984,1988
@@ -63223,6 +63241,7 @@
 78279,Jon Sundvold,Richfield Coliseum,Richfield,home,Regular Season,9,1,8,0.111,38,4.2,10,1984,1991
 78279,Jon Sundvold,Salt Palace,Salt Lake City,home,Regular Season,19,3,16,0.158,181,9.5,21,1984,1991
 78279,Jon Sundvold,San Diego Sports Arena,San Diego,home,Regular Season,2,1,1,0.5,23,11.5,19,1984,1984
+78279,Jon Sundvold,Seattle Center Coliseum,Seattle,home,Playoffs,1,1,0,1.0,2,2.0,2,1984,1984
 78279,Jon Sundvold,Sleep Train Arena,Sacramento,home,Regular Season,2,0,2,0.0,17,8.5,11,1989,1990
 78279,Jon Sundvold,The Forum,Inglewood,home,Playoffs,4,0,4,0.0,35,8.8,14,1986,1988
 78279,Jon Sundvold,The Forum,Inglewood,home,Regular Season,13,2,11,0.154,90,6.9,20,1984,1990
@@ -65721,7 +65740,7 @@
 76252,Junior Bridgeman,Izod Center,East Rutherford,home,Regular Season,11,7,4,0.636,133,12.1,30,1982,1987
 76252,Junior Bridgeman,Kemper Arena,Kansas City,home,Regular Season,15,6,9,0.4,190,12.7,23,1976,1985
 76252,Junior Bridgeman,KeyArena,Seattle,home,Regular Season,3,1,2,0.333,40,13.3,20,1986,1986
-76252,Junior Bridgeman,Kingdome,Seattle,home,Playoffs,3,2,1,0.667,32,10.7,19,1980,1980
+76252,Junior Bridgeman,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,8,8.0,8,1980,1980
 76252,Junior Bridgeman,Kingdome,Seattle,home,Regular Season,11,2,9,0.182,132,12.0,24,1979,1985
 76252,Junior Bridgeman,LA Memorial Sports Arena,Los Angeles,home,Regular Season,70,36,34,0.514,797,11.4,23,1985,1987
 76252,Junior Bridgeman,Louisiana Superdome,New Orleans,home,Regular Season,6,3,3,0.5,81,13.5,24,1976,1979
@@ -65741,6 +65760,7 @@
 76252,Junior Bridgeman,Rutgers Athletic Center,Piscataway,home,Regular Season,8,4,4,0.5,155,19.4,26,1978,1981
 76252,Junior Bridgeman,Salt Palace,Salt Lake City,home,Regular Season,11,6,5,0.545,179,16.3,28,1980,1987
 76252,Junior Bridgeman,San Diego Sports Arena,San Diego,home,Regular Season,8,4,4,0.5,166,20.8,29,1979,1984
+76252,Junior Bridgeman,Seattle Center Coliseum,Seattle,home,Playoffs,2,1,1,0.5,24,12.0,19,1980,1980
 76252,Junior Bridgeman,Seattle Center Coliseum,Seattle,home,Regular Season,7,1,6,0.143,75,10.7,16,1976,1978
 76252,Junior Bridgeman,The Forum,Inglewood,home,Regular Season,19,3,16,0.158,257,13.5,30,1976,1986
 76252,Junior Bridgeman,The Omni,Atlanta,home,Playoffs,2,0,2,0.0,33,16.5,20,1984,1984
@@ -66510,6 +66530,7 @@
 76003,Kareem Abdul-Jabbar,Cobo Arena,Detroit,home,Regular Season,23,15,8,0.652,655,28.5,46,1970,1978
 76003,Kareem Abdul-Jabbar,Cow Palace,San Francisco,home,Playoffs,2,1,1,0.5,57,28.5,32,1971,1971
 76003,Kareem Abdul-Jabbar,Cow Palace,San Francisco,home,Regular Season,6,4,2,0.667,133,22.2,28,1970,1971
+76003,Kareem Abdul-Jabbar,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,2,0,1.0,58,29.0,33,1980,1980
 76003,Kareem Abdul-Jabbar,HemisFair Arena,San Antonio,home,Playoffs,7,7,0,1.0,164,23.4,28,1982,1988
 76003,Kareem Abdul-Jabbar,HemisFair Arena,San Antonio,home,Regular Season,27,11,16,0.407,613,22.7,38,1977,1989
 76003,Kareem Abdul-Jabbar,Hofheinz Pavilion,Houston,home,Regular Season,5,4,1,0.8,166,33.2,39,1973,1975
@@ -66518,7 +66539,7 @@
 76003,Kareem Abdul-Jabbar,Kemper Arena,Kansas City,home,Regular Season,17,9,8,0.529,410,24.1,36,1976,1985
 76003,Kareem Abdul-Jabbar,KeyArena,Seattle,home,Playoffs,4,4,0,1.0,55,13.8,28,1987,1989
 76003,Kareem Abdul-Jabbar,KeyArena,Seattle,home,Regular Season,12,5,7,0.417,147,12.2,22,1986,1989
-76003,Kareem Abdul-Jabbar,Kingdome,Seattle,home,Playoffs,4,2,2,0.5,114,28.5,33,1979,1980
+76003,Kareem Abdul-Jabbar,Kingdome,Seattle,home,Playoffs,2,0,2,0.0,56,28.0,31,1979,1979
 76003,Kareem Abdul-Jabbar,Kingdome,Seattle,home,Regular Season,20,11,9,0.55,492,24.6,34,1979,1985
 76003,Kareem Abdul-Jabbar,LA Memorial Sports Arena,Los Angeles,home,Regular Season,14,10,4,0.714,226,16.1,34,1985,1989
 76003,Kareem Abdul-Jabbar,Louisiana Superdome,New Orleans,home,Regular Season,7,4,3,0.571,202,28.9,35,1976,1979
@@ -71867,7 +71888,7 @@
 77719,Kurt Nimphius,Izod Center,East Rutherford,home,Regular Season,8,4,4,0.5,29,3.6,6,1982,1988
 77719,Kurt Nimphius,Kemper Arena,Kansas City,home,Regular Season,12,5,7,0.417,77,6.4,14,1982,1985
 77719,Kurt Nimphius,KeyArena,Seattle,home,Regular Season,8,3,5,0.375,53,6.6,18,1986,1988
-77719,Kurt Nimphius,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,13,6.5,7,1984,1984
+77719,Kurt Nimphius,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,6,6.0,6,1984,1984
 77719,Kurt Nimphius,Kingdome,Seattle,home,Regular Season,9,2,7,0.222,49,5.4,12,1982,1985
 77719,Kurt Nimphius,LA Memorial Sports Arena,Los Angeles,home,Regular Season,55,26,29,0.473,507,9.2,20,1985,1988
 77719,Kurt Nimphius,MECCA Arena,Milwaukee,home,Regular Season,6,0,6,0.0,42,7.0,10,1983,1988
@@ -71886,6 +71907,7 @@
 77719,Kurt Nimphius,Richfield Coliseum,Richfield,home,Regular Season,9,3,6,0.333,44,4.9,12,1982,1990
 77719,Kurt Nimphius,Salt Palace,Salt Lake City,home,Regular Season,16,5,11,0.312,147,9.2,22,1982,1990
 77719,Kurt Nimphius,San Diego Sports Arena,San Diego,home,Regular Season,8,6,2,0.75,73,9.1,16,1982,1984
+77719,Kurt Nimphius,Seattle Center Coliseum,Seattle,home,Playoffs,1,0,1,0.0,7,7.0,7,1984,1984
 77719,Kurt Nimphius,The Forum,Inglewood,home,Playoffs,5,0,5,0.0,16,3.2,6,1984,1988
 77719,Kurt Nimphius,The Forum,Inglewood,home,Regular Season,15,3,12,0.2,96,6.4,21,1982,1988
 77719,Kurt Nimphius,The Omni,Atlanta,home,Regular Season,9,2,7,0.222,63,7.0,13,1982,1988
@@ -75975,12 +75997,13 @@
 78133,Lonnie Shelton,Capital Centre,Landover,home,Regular Season,15,6,9,0.4,175,11.7,25,1977,1986
 78133,Lonnie Shelton,Chicago Stadium,Chicago,home,Regular Season,17,9,8,0.529,175,10.3,18,1977,1985
 78133,Lonnie Shelton,Cobo Arena,Detroit,home,Regular Season,3,2,1,0.667,53,17.7,27,1977,1978
+78133,Lonnie Shelton,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,0,2,0.0,22,11.0,15,1980,1980
 78133,Lonnie Shelton,HemisFair Arena,San Antonio,home,Playoffs,2,0,2,0.0,23,11.5,15,1982,1982
 78133,Lonnie Shelton,HemisFair Arena,San Antonio,home,Regular Season,13,1,12,0.077,154,11.8,19,1977,1986
 78133,Lonnie Shelton,Izod Center,East Rutherford,home,Regular Season,9,1,8,0.111,62,6.9,14,1982,1986
 78133,Lonnie Shelton,Kemper Arena,Kansas City,home,Regular Season,13,7,6,0.538,179,13.8,30,1977,1985
 78133,Lonnie Shelton,KeyArena,Seattle,home,Regular Season,1,0,1,0.0,2,2.0,2,1986,1986
-78133,Lonnie Shelton,Kingdome,Seattle,home,Playoffs,20,12,8,0.6,235,11.8,25,1979,1983
+78133,Lonnie Shelton,Kingdome,Seattle,home,Playoffs,15,10,5,0.667,162,10.8,20,1979,1983
 78133,Lonnie Shelton,Kingdome,Seattle,home,Regular Season,164,123,41,0.75,2314,14.1,30,1979,1985
 78133,Lonnie Shelton,LA Memorial Sports Arena,Los Angeles,home,Regular Season,2,1,1,0.5,15,7.5,11,1985,1986
 78133,Lonnie Shelton,Louisiana Superdome,New Orleans,home,Regular Season,5,2,3,0.4,75,15.0,24,1977,1979
@@ -76002,7 +76025,7 @@
 78133,Lonnie Shelton,Rutgers Athletic Center,Piscataway,home,Regular Season,5,4,1,0.8,45,9.0,17,1978,1980
 78133,Lonnie Shelton,Salt Palace,Salt Lake City,home,Regular Season,11,9,2,0.818,121,11.0,18,1980,1985
 78133,Lonnie Shelton,San Diego Sports Arena,San Diego,home,Regular Season,12,6,6,0.5,153,12.8,20,1979,1984
-78133,Lonnie Shelton,Seattle Center Coliseum,Seattle,home,Playoffs,3,3,0,1.0,47,15.7,22,1979,1979
+78133,Lonnie Shelton,Seattle Center Coliseum,Seattle,home,Playoffs,6,5,1,0.833,98,16.3,25,1979,1980
 78133,Lonnie Shelton,Seattle Center Coliseum,Seattle,home,Regular Season,3,1,2,0.333,31,10.3,14,1977,1978
 78133,Lonnie Shelton,The Forum,Inglewood,home,Playoffs,5,2,3,0.4,67,13.4,16,1979,1980
 78133,Lonnie Shelton,The Forum,Inglewood,home,Regular Season,18,4,14,0.222,246,13.7,25,1977,1985
@@ -77841,6 +77864,7 @@
 77142,Magic Johnson,Charlotte Coliseum,Charlotte,home,Regular Season,5,4,1,0.8,91,18.2,27,1989,1996
 77142,Magic Johnson,Chicago Stadium,Chicago,home,Playoffs,2,1,1,0.5,33,16.5,19,1991,1991
 77142,Magic Johnson,Chicago Stadium,Chicago,home,Regular Season,13,8,5,0.615,275,21.2,32,1980,1991
+77142,Magic Johnson,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,2,0,1.0,29,14.5,15,1980,1980
 77142,Magic Johnson,HemisFair Arena,San Antonio,home,Playoffs,7,7,0,1.0,119,17.0,31,1982,1988
 77142,Magic Johnson,HemisFair Arena,San Antonio,home,Regular Season,25,11,14,0.44,507,20.3,32,1980,1991
 77142,Magic Johnson,Hubert H. Humphrey Metrodome,Minneapolis,home,Regular Season,2,2,0,1.0,63,31.5,37,1990,1990
@@ -77849,7 +77873,6 @@
 77142,Magic Johnson,Kemper Arena,Kansas City,home,Regular Season,10,9,1,0.9,171,17.1,29,1981,1985
 77142,Magic Johnson,KeyArena,Seattle,home,Playoffs,4,4,0,1.0,67,16.8,21,1987,1989
 77142,Magic Johnson,KeyArena,Seattle,home,Regular Season,16,7,9,0.438,342,21.4,34,1986,1996
-77142,Magic Johnson,Kingdome,Seattle,home,Playoffs,2,2,0,1.0,29,14.5,15,1980,1980
 77142,Magic Johnson,Kingdome,Seattle,home,Regular Season,16,8,8,0.5,204,12.8,26,1980,1985
 77142,Magic Johnson,LA Memorial Sports Arena,Los Angeles,home,Regular Season,18,14,4,0.778,377,20.9,30,1985,1991
 77142,Magic Johnson,MECCA Arena,Milwaukee,home,Regular Season,10,4,6,0.4,202,20.2,34,1980,1988
@@ -79830,7 +79853,7 @@
 76016,Mark Aguirre,Kemper Arena,Kansas City,home,Regular Season,11,4,7,0.364,265,24.1,38,1982,1985
 76016,Mark Aguirre,KeyArena,Seattle,home,Playoffs,2,0,2,0.0,29,14.5,16,1987,1987
 76016,Mark Aguirre,KeyArena,Seattle,home,Regular Season,16,10,6,0.625,302,18.9,29,1986,1994
-76016,Mark Aguirre,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,54,27.0,29,1984,1984
+76016,Mark Aguirre,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,29,29.0,29,1984,1984
 76016,Mark Aguirre,Kingdome,Seattle,home,Regular Season,8,2,6,0.25,186,23.2,37,1982,1985
 76016,Mark Aguirre,LA Memorial Sports Arena,Los Angeles,home,Regular Season,34,18,16,0.529,441,13.0,31,1985,1994
 76016,Mark Aguirre,MECCA Arena,Milwaukee,home,Regular Season,5,2,3,0.4,94,18.8,30,1983,1988
@@ -79852,6 +79875,7 @@
 76016,Mark Aguirre,Salt Palace,Salt Lake City,home,Playoffs,2,1,1,0.5,38,19.0,28,1986,1986
 76016,Mark Aguirre,Salt Palace,Salt Lake City,home,Regular Season,24,8,16,0.333,516,21.5,34,1982,1991
 76016,Mark Aguirre,San Diego Sports Arena,San Diego,home,Regular Season,7,5,2,0.714,213,30.4,40,1982,1984
+76016,Mark Aguirre,Seattle Center Coliseum,Seattle,home,Playoffs,1,0,1,0.0,25,25.0,25,1984,1984
 76016,Mark Aguirre,Sleep Train Arena,Sacramento,home,Regular Season,5,4,1,0.8,67,13.4,19,1989,1994
 76016,Mark Aguirre,Target Center,Minneapolis,home,Regular Season,3,2,1,0.667,29,9.7,22,1991,1994
 76016,Mark Aguirre,The Forum,Inglewood,home,Playoffs,12,2,10,0.167,213,17.8,31,1984,1989
@@ -80240,11 +80264,11 @@
 77334,Mark Landsberger,Capital Centre,Landover,home,Regular Season,8,1,7,0.125,32,4.0,10,1978,1984
 77334,Mark Landsberger,Chicago Stadium,Chicago,home,Regular Season,88,47,41,0.534,640,7.3,25,1978,1984
 77334,Mark Landsberger,Cobo Arena,Detroit,home,Regular Season,2,1,1,0.5,16,8.0,10,1978,1978
+77334,Mark Landsberger,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,2,0,1.0,2,1.0,2,1980,1980
 77334,Mark Landsberger,HemisFair Arena,San Antonio,home,Playoffs,2,2,0,1.0,6,3.0,6,1982,1983
 77334,Mark Landsberger,HemisFair Arena,San Antonio,home,Regular Season,9,1,8,0.111,37,4.1,16,1978,1983
 77334,Mark Landsberger,Izod Center,East Rutherford,home,Regular Season,2,0,2,0.0,3,1.5,2,1982,1984
 77334,Mark Landsberger,Kemper Arena,Kansas City,home,Regular Season,10,5,5,0.5,56,5.6,22,1978,1984
-77334,Mark Landsberger,Kingdome,Seattle,home,Playoffs,2,2,0,1.0,2,1.0,2,1980,1980
 77334,Mark Landsberger,Kingdome,Seattle,home,Regular Season,12,8,4,0.667,80,6.7,19,1979,1983
 77334,Mark Landsberger,Louisiana Superdome,New Orleans,home,Regular Season,4,0,4,0.0,17,4.2,9,1978,1979
 77334,Mark Landsberger,MECCA Arena,Milwaukee,home,Playoffs,2,0,2,0.0,0,0.0,0,1984,1984
@@ -80659,7 +80683,6 @@
 770,Mark West,Kemper Arena,Kansas City,home,Regular Season,3,1,2,0.333,4,1.3,2,1984,1985
 770,Mark West,KeyArena,Seattle,home,Playoffs,3,1,2,0.333,8,2.7,4,1993,1993
 770,Mark West,KeyArena,Seattle,home,Regular Season,22,5,17,0.227,149,6.8,15,1986,2000
-770,Mark West,Kingdome,Seattle,home,Playoffs,1,0,1,0.0,0,0.0,0,1984,1984
 770,Mark West,Kingdome,Seattle,home,Regular Season,2,1,1,0.5,11,5.5,10,1984,1985
 770,Mark West,LA Memorial Sports Arena,Los Angeles,home,Regular Season,21,11,10,0.524,140,6.7,16,1985,1999
 770,Mark West,MECCA Arena,Milwaukee,home,Regular Season,12,2,10,0.167,63,5.2,12,1985,1988
@@ -80688,6 +80711,7 @@
 770,Mark West,Salt Palace,Salt Lake City,home,Regular Season,13,4,9,0.308,92,7.1,15,1984,1991
 770,Mark West,San Diego Sports Arena,San Diego,home,Regular Season,1,1,0,1.0,0,0.0,0,1984,1984
 770,Mark West,San Jose Arena,San Jose,home,Regular Season,1,0,1,0.0,0,0.0,0,1997,1997
+770,Mark West,Seattle Center Coliseum,Seattle,home,Playoffs,1,0,1,0.0,0,0.0,0,1984,1984
 770,Mark West,SkyDome,Toronto,home,Regular Season,5,4,1,0.8,10,2.0,4,1996,1999
 770,Mark West,Sleep Train Arena,Sacramento,home,Regular Season,17,13,4,0.765,83,4.9,12,1989,1998
 770,Mark West,TD Garden,Boston,home,Regular Season,3,1,2,0.333,0,0.0,0,1996,1999
@@ -81049,7 +81073,7 @@
 77160,Marques Johnson,Izod Center,East Rutherford,home,Regular Season,7,5,2,0.714,120,17.1,29,1982,1986
 77160,Marques Johnson,Kemper Arena,Kansas City,home,Regular Season,10,5,5,0.5,215,21.5,31,1978,1985
 77160,Marques Johnson,KeyArena,Seattle,home,Regular Season,3,1,2,0.333,74,24.7,30,1986,1986
-77160,Marques Johnson,Kingdome,Seattle,home,Playoffs,4,2,2,0.5,70,17.5,22,1980,1980
+77160,Marques Johnson,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,16,16.0,16,1980,1980
 77160,Marques Johnson,Kingdome,Seattle,home,Regular Season,12,2,10,0.167,265,22.1,33,1979,1985
 77160,Marques Johnson,LA Memorial Sports Arena,Los Angeles,home,Regular Season,71,35,36,0.493,1287,18.1,33,1985,1987
 77160,Marques Johnson,Louisiana Superdome,New Orleans,home,Regular Season,3,3,0,1.0,85,28.3,33,1978,1979
@@ -81068,6 +81092,7 @@
 77160,Marques Johnson,Rutgers Athletic Center,Piscataway,home,Regular Season,7,3,4,0.429,117,16.7,24,1978,1981
 77160,Marques Johnson,Salt Palace,Salt Lake City,home,Regular Season,12,7,5,0.583,214,17.8,31,1980,1987
 77160,Marques Johnson,San Diego Sports Arena,San Diego,home,Regular Season,9,5,4,0.556,241,26.8,39,1979,1984
+77160,Marques Johnson,Seattle Center Coliseum,Seattle,home,Playoffs,3,1,2,0.333,54,18.0,22,1980,1980
 77160,Marques Johnson,Seattle Center Coliseum,Seattle,home,Regular Season,2,0,2,0.0,39,19.5,20,1978,1978
 77160,Marques Johnson,The Forum,Inglewood,home,Regular Season,16,3,13,0.188,327,20.4,34,1978,1986
 77160,Marques Johnson,The Omni,Atlanta,home,Playoffs,2,0,2,0.0,46,23.0,28,1984,1984
@@ -83576,6 +83601,7 @@
 76444,Michael Cooper,Capital Centre,Landover,home,Regular Season,11,3,8,0.273,81,7.4,14,1980,1990
 76444,Michael Cooper,Charlotte Coliseum,Charlotte,home,Regular Season,3,3,0,1.0,16,5.3,10,1989,1990
 76444,Michael Cooper,Chicago Stadium,Chicago,home,Regular Season,12,9,3,0.75,111,9.2,19,1980,1990
+76444,Michael Cooper,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,2,0,1.0,20,10.0,11,1980,1980
 76444,Michael Cooper,HemisFair Arena,San Antonio,home,Playoffs,7,7,0,1.0,69,9.9,14,1982,1988
 76444,Michael Cooper,HemisFair Arena,San Antonio,home,Regular Season,25,11,14,0.44,221,8.8,16,1980,1990
 76444,Michael Cooper,Hubert H. Humphrey Metrodome,Minneapolis,home,Regular Season,2,2,0,1.0,3,1.5,3,1990,1990
@@ -83584,7 +83610,6 @@
 76444,Michael Cooper,Kemper Arena,Kansas City,home,Regular Season,12,10,2,0.833,85,7.1,17,1981,1985
 76444,Michael Cooper,KeyArena,Seattle,home,Playoffs,4,4,0,1.0,28,7.0,12,1987,1989
 76444,Michael Cooper,KeyArena,Seattle,home,Regular Season,12,6,6,0.5,57,4.8,14,1986,1990
-76444,Michael Cooper,Kingdome,Seattle,home,Playoffs,2,2,0,1.0,20,10.0,11,1980,1980
 76444,Michael Cooper,Kingdome,Seattle,home,Regular Season,18,10,8,0.556,180,10.0,18,1980,1985
 76444,Michael Cooper,LA Memorial Sports Arena,Los Angeles,home,Regular Season,17,13,4,0.765,148,8.7,16,1985,1990
 76444,Michael Cooper,MECCA Arena,Milwaukee,home,Regular Season,10,4,6,0.4,70,7.0,13,1980,1988
@@ -90053,12 +90078,13 @@
 77721,Norm Nixon,Charlotte Coliseum,Charlotte,home,Regular Season,1,0,1,0.0,12,12.0,12,1989,1989
 77721,Norm Nixon,Chicago Stadium,Chicago,home,Regular Season,14,8,6,0.571,246,17.6,26,1978,1989
 77721,Norm Nixon,Cobo Arena,Detroit,home,Regular Season,2,1,1,0.5,40,20.0,23,1978,1978
+77721,Norm Nixon,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,2,0,1.0,36,18.0,19,1980,1980
 77721,Norm Nixon,HemisFair Arena,San Antonio,home,Playoffs,5,5,0,1.0,104,20.8,30,1982,1983
 77721,Norm Nixon,HemisFair Arena,San Antonio,home,Regular Season,20,3,17,0.15,326,16.3,33,1978,1986
 77721,Norm Nixon,Izod Center,East Rutherford,home,Regular Season,6,1,5,0.167,106,17.7,23,1982,1989
 77721,Norm Nixon,Kemper Arena,Kansas City,home,Regular Season,16,6,10,0.375,236,14.8,27,1978,1985
 77721,Norm Nixon,KeyArena,Seattle,home,Regular Season,5,1,4,0.2,34,6.8,13,1986,1989
-77721,Norm Nixon,Kingdome,Seattle,home,Playoffs,4,2,2,0.5,67,16.8,19,1979,1980
+77721,Norm Nixon,Kingdome,Seattle,home,Playoffs,2,0,2,0.0,31,15.5,19,1979,1979
 77721,Norm Nixon,Kingdome,Seattle,home,Regular Season,19,9,10,0.474,313,16.5,24,1979,1985
 77721,Norm Nixon,LA Memorial Sports Arena,Los Angeles,home,Regular Season,95,45,50,0.474,1328,14.0,39,1985,1989
 77721,Norm Nixon,Louisiana Superdome,New Orleans,home,Regular Season,4,2,2,0.5,58,14.5,20,1978,1979
@@ -92235,7 +92261,7 @@
 76483,Pat Cummings,Izod Center,East Rutherford,home,Regular Season,14,4,10,0.286,128,9.1,24,1982,1991
 76483,Pat Cummings,Kemper Arena,Kansas City,home,Regular Season,8,3,5,0.375,109,13.6,25,1981,1984
 76483,Pat Cummings,KeyArena,Seattle,home,Regular Season,2,0,2,0.0,25,12.5,19,1987,1989
-76483,Pat Cummings,Kingdome,Seattle,home,Playoffs,6,3,3,0.5,43,7.2,16,1980,1984
+76483,Pat Cummings,Kingdome,Seattle,home,Playoffs,2,2,0,1.0,24,12.0,16,1980,1984
 76483,Pat Cummings,Kingdome,Seattle,home,Regular Season,11,3,8,0.273,112,10.2,27,1980,1985
 76483,Pat Cummings,LA Memorial Sports Arena,Los Angeles,home,Regular Season,5,3,2,0.6,54,10.8,18,1985,1989
 76483,Pat Cummings,MECCA Arena,Milwaukee,home,Playoffs,7,3,4,0.429,13,1.9,9,1980,1982
@@ -92255,6 +92281,7 @@
 76483,Pat Cummings,Rutgers Athletic Center,Piscataway,home,Regular Season,4,3,1,0.75,52,13.0,18,1980,1981
 76483,Pat Cummings,Salt Palace,Salt Lake City,home,Regular Season,15,5,10,0.333,126,8.4,20,1980,1990
 76483,Pat Cummings,San Diego Sports Arena,San Diego,home,Regular Season,10,8,2,0.8,77,7.7,18,1980,1984
+76483,Pat Cummings,Seattle Center Coliseum,Seattle,home,Playoffs,4,1,3,0.25,19,4.8,11,1980,1984
 76483,Pat Cummings,Sleep Train Arena,Sacramento,home,Regular Season,1,0,1,0.0,16,16.0,16,1989,1989
 76483,Pat Cummings,The Forum,Inglewood,home,Playoffs,3,0,3,0.0,26,8.7,12,1984,1984
 76483,Pat Cummings,The Forum,Inglewood,home,Regular Season,13,4,9,0.308,136,10.5,19,1980,1990
@@ -93352,13 +93379,14 @@
 78151,Paul Silas,Cobo Arena,Detroit,home,Regular Season,35,21,14,0.6,376,10.7,22,1965,1978
 78151,Paul Silas,Cow Palace,San Francisco,home,Playoffs,5,0,5,0.0,27,5.4,12,1967,1968
 78151,Paul Silas,Cow Palace,San Francisco,home,Regular Season,25,14,11,0.56,193,7.7,24,1965,1971
+78151,Paul Silas,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,0,2,0.0,6,3.0,4,1980,1980
 78151,Paul Silas,HemisFair Arena,San Antonio,home,Regular Season,6,1,5,0.167,35,5.8,8,1977,1980
 78151,Paul Silas,Hofheinz Pavilion,Houston,home,Playoffs,2,1,1,0.5,18,9.0,12,1975,1975
 78151,Paul Silas,Hofheinz Pavilion,Houston,home,Regular Season,9,7,2,0.778,113,12.6,22,1972,1975
 78151,Paul Silas,Kemper Arena,Kansas City,home,Regular Season,8,3,5,0.375,50,6.2,14,1976,1979
 78151,Paul Silas,Kiel Auditorium,St. Louis,home,Playoffs,12,8,4,0.667,78,6.5,20,1965,1968
 78151,Paul Silas,Kiel Auditorium,St. Louis,home,Regular Season,136,99,37,0.728,995,7.3,25,1965,1968
-78151,Paul Silas,Kingdome,Seattle,home,Playoffs,15,9,6,0.6,51,3.4,6,1978,1980
+78151,Paul Silas,Kingdome,Seattle,home,Playoffs,10,7,3,0.7,31,3.1,6,1978,1980
 78151,Paul Silas,Kingdome,Seattle,home,Regular Season,82,64,18,0.78,372,4.5,14,1979,1980
 78151,Paul Silas,LA Memorial Sports Arena,Los Angeles,home,Playoffs,4,1,3,0.25,14,3.5,8,1966,1966
 78151,Paul Silas,LA Memorial Sports Arena,Los Angeles,home,Regular Season,13,6,7,0.462,78,6.0,14,1965,1967
@@ -93383,7 +93411,7 @@
 78151,Paul Silas,Rutgers Athletic Center,Piscataway,home,Regular Season,5,4,1,0.8,29,5.8,10,1978,1980
 78151,Paul Silas,Salt Palace,Salt Lake City,home,Regular Season,3,2,1,0.667,2,0.7,2,1980,1980
 78151,Paul Silas,San Diego Sports Arena,San Diego,home,Regular Season,13,5,8,0.385,132,10.2,19,1968,1980
-78151,Paul Silas,Seattle Center Coliseum,Seattle,home,Playoffs,14,13,1,0.929,67,4.8,10,1978,1979
+78151,Paul Silas,Seattle Center Coliseum,Seattle,home,Playoffs,17,15,2,0.882,81,4.8,10,1978,1980
 78151,Paul Silas,Seattle Center Coliseum,Seattle,home,Regular Season,65,46,19,0.708,535,8.2,29,1968,1978
 78151,Paul Silas,The Forum,Inglewood,home,Playoffs,12,3,9,0.25,91,7.6,26,1969,1980
 78151,Paul Silas,The Forum,Inglewood,home,Regular Season,30,14,16,0.467,334,11.1,27,1968,1980
@@ -95131,7 +95159,7 @@
 76296,Quinn Buckner,HemisFair Arena,San Antonio,home,Regular Season,12,5,7,0.417,100,8.3,20,1977,1985
 76296,Quinn Buckner,Izod Center,East Rutherford,home,Regular Season,13,9,4,0.692,97,7.5,22,1982,1986
 76296,Quinn Buckner,Kemper Arena,Kansas City,home,Regular Season,11,6,5,0.545,101,9.2,31,1977,1985
-76296,Quinn Buckner,Kingdome,Seattle,home,Playoffs,4,2,2,0.5,17,4.2,8,1980,1980
+76296,Quinn Buckner,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,4,4.0,4,1980,1980
 76296,Quinn Buckner,Kingdome,Seattle,home,Regular Season,9,4,5,0.444,70,7.8,20,1979,1985
 76296,Quinn Buckner,LA Memorial Sports Arena,Los Angeles,home,Regular Season,1,1,0,1.0,4,4.0,4,1985,1985
 76296,Quinn Buckner,Louisiana Superdome,New Orleans,home,Regular Season,5,3,2,0.6,35,7.0,19,1977,1979
@@ -95154,6 +95182,7 @@
 76296,Quinn Buckner,Rutgers Athletic Center,Piscataway,home,Regular Season,8,4,4,0.5,69,8.6,14,1978,1981
 76296,Quinn Buckner,Salt Palace,Salt Lake City,home,Regular Season,7,5,2,0.714,71,10.1,16,1980,1984
 76296,Quinn Buckner,San Diego Sports Arena,San Diego,home,Regular Season,7,3,4,0.429,41,5.9,15,1979,1983
+76296,Quinn Buckner,Seattle Center Coliseum,Seattle,home,Playoffs,3,1,2,0.333,13,4.3,8,1980,1980
 76296,Quinn Buckner,Seattle Center Coliseum,Seattle,home,Regular Season,4,0,4,0.0,26,6.5,10,1977,1978
 76296,Quinn Buckner,The Forum,Inglewood,home,Playoffs,5,2,3,0.4,12,2.4,6,1984,1985
 76296,Quinn Buckner,The Forum,Inglewood,home,Regular Season,14,4,10,0.286,112,8.0,18,1977,1986
@@ -97540,7 +97569,7 @@
 77273,Reggie King,Izod Center,East Rutherford,home,Regular Season,4,0,4,0.0,28,7.0,12,1982,1985
 77273,Reggie King,Kemper Arena,Kansas City,home,Playoffs,7,3,4,0.429,146,20.9,31,1981,1981
 77273,Reggie King,Kemper Arena,Kansas City,home,Regular Season,115,71,44,0.617,1297,11.3,29,1981,1985
-77273,Reggie King,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,4,2.0,4,1984,1984
+77273,Reggie King,Kingdome,Seattle,home,Playoffs,1,0,1,0.0,0,0.0,0,1984,1984
 77273,Reggie King,Kingdome,Seattle,home,Regular Season,79,46,33,0.582,432,5.5,21,1980,1985
 77273,Reggie King,LA Memorial Sports Arena,Los Angeles,home,Regular Season,3,1,2,0.333,8,2.7,6,1985,1985
 77273,Reggie King,MECCA Arena,Milwaukee,home,Regular Season,8,2,6,0.25,86,10.8,23,1980,1985
@@ -97559,6 +97588,7 @@
 77273,Reggie King,Rutgers Athletic Center,Piscataway,home,Regular Season,2,1,1,0.5,23,11.5,21,1980,1981
 77273,Reggie King,Salt Palace,Salt Lake City,home,Regular Season,14,8,6,0.571,125,8.9,28,1980,1985
 77273,Reggie King,San Diego Sports Arena,San Diego,home,Regular Season,9,6,3,0.667,91,10.1,20,1980,1984
+77273,Reggie King,Seattle Center Coliseum,Seattle,home,Playoffs,1,1,0,1.0,4,4.0,4,1984,1984
 77273,Reggie King,The Forum,Inglewood,home,Regular Season,14,2,12,0.143,148,10.6,27,1980,1985
 77273,Reggie King,The Omni,Atlanta,home,Regular Season,6,2,4,0.333,38,6.3,13,1980,1985
 77273,Reggie King,The Spectrum,Philadelphia,home,Regular Season,6,0,6,0.0,42,7.0,20,1980,1985
@@ -98421,7 +98451,7 @@
 78468,Richard Washington,Izod Center,East Rutherford,home,Regular Season,1,0,1,0.0,10,10.0,10,1982,1982
 78468,Richard Washington,Kemper Arena,Kansas City,home,Playoffs,1,1,0,1.0,8,8.0,8,1979,1979
 78468,Richard Washington,Kemper Arena,Kansas City,home,Regular Season,90,56,34,0.622,1017,11.3,29,1977,1981
-78468,Richard Washington,Kingdome,Seattle,home,Playoffs,4,2,2,0.5,39,9.8,21,1980,1980
+78468,Richard Washington,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,21,21.0,21,1980,1980
 78468,Richard Washington,Kingdome,Seattle,home,Regular Season,6,2,4,0.333,40,6.7,24,1979,1981
 78468,Richard Washington,Louisiana Superdome,New Orleans,home,Regular Season,3,0,3,0.0,43,14.3,19,1977,1978
 78468,Richard Washington,MECCA Arena,Milwaukee,home,Playoffs,3,1,2,0.333,12,4.0,8,1980,1980
@@ -98439,6 +98469,7 @@
 78468,Richard Washington,Rutgers Athletic Center,Piscataway,home,Regular Season,5,3,2,0.6,60,12.0,18,1978,1981
 78468,Richard Washington,Salt Palace,Salt Lake City,home,Regular Season,4,2,2,0.5,32,8.0,18,1980,1981
 78468,Richard Washington,San Diego Sports Arena,San Diego,home,Regular Season,5,2,3,0.4,27,5.4,20,1979,1981
+78468,Richard Washington,Seattle Center Coliseum,Seattle,home,Playoffs,3,1,2,0.333,18,6.0,8,1980,1980
 78468,Richard Washington,Seattle Center Coliseum,Seattle,home,Regular Season,4,1,3,0.25,58,14.5,17,1977,1978
 78468,Richard Washington,The Forum,Inglewood,home,Regular Season,9,1,8,0.111,85,9.4,24,1977,1981
 78468,Richard Washington,The Omni,Atlanta,home,Regular Season,8,5,3,0.625,51,6.4,20,1977,1982
@@ -101020,7 +101051,7 @@
 76176,Rolando Blackman,Kemper Arena,Kansas City,home,Regular Season,12,5,7,0.417,225,18.8,27,1982,1985
 76176,Rolando Blackman,KeyArena,Seattle,home,Playoffs,2,0,2,0.0,52,26.0,27,1987,1987
 76176,Rolando Blackman,KeyArena,Seattle,home,Regular Season,18,9,9,0.5,345,19.2,32,1986,1994
-76176,Rolando Blackman,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,47,23.5,27,1984,1984
+76176,Rolando Blackman,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,20,20.0,20,1984,1984
 76176,Rolando Blackman,Kingdome,Seattle,home,Regular Season,10,2,8,0.2,161,16.1,24,1982,1985
 76176,Rolando Blackman,LA Memorial Sports Arena,Los Angeles,home,Regular Season,19,10,9,0.526,338,17.8,30,1985,1994
 76176,Rolando Blackman,MECCA Arena,Milwaukee,home,Regular Season,7,2,5,0.286,134,19.1,27,1982,1988
@@ -101041,6 +101072,7 @@
 76176,Rolando Blackman,Salt Palace,Salt Lake City,home,Playoffs,2,1,1,0.5,36,18.0,20,1986,1986
 76176,Rolando Blackman,Salt Palace,Salt Lake City,home,Regular Season,27,7,20,0.259,476,17.6,37,1982,1991
 76176,Rolando Blackman,San Diego Sports Arena,San Diego,home,Regular Season,8,6,2,0.75,134,16.8,37,1982,1984
+76176,Rolando Blackman,Seattle Center Coliseum,Seattle,home,Playoffs,1,0,1,0.0,27,27.0,27,1984,1984
 76176,Rolando Blackman,Sleep Train Arena,Sacramento,home,Regular Season,8,2,6,0.25,149,18.6,26,1989,1993
 76176,Rolando Blackman,Target Center,Minneapolis,home,Regular Season,6,2,4,0.333,115,19.2,22,1991,1993
 76176,Rolando Blackman,The Forum,Inglewood,home,Playoffs,10,0,10,0.0,176,17.6,27,1984,1988
@@ -104675,7 +104707,7 @@
 77518,Scooter McCray,HemisFair Arena,San Antonio,home,Regular Season,3,1,2,0.333,10,3.3,6,1984,1987
 77518,Scooter McCray,Izod Center,East Rutherford,home,Regular Season,1,0,1,0.0,1,1.0,1,1987,1987
 77518,Scooter McCray,Kemper Arena,Kansas City,home,Regular Season,1,1,0,1.0,1,1.0,1,1984,1984
-77518,Scooter McCray,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,6,3.0,6,1984,1984
+77518,Scooter McCray,Kingdome,Seattle,home,Playoffs,1,0,1,0.0,6,6.0,6,1984,1984
 77518,Scooter McCray,Kingdome,Seattle,home,Regular Season,26,21,5,0.808,58,2.2,13,1984,1985
 77518,Scooter McCray,LA Memorial Sports Arena,Los Angeles,home,Regular Season,1,1,0,1.0,4,4.0,4,1987,1987
 77518,Scooter McCray,Madison Square Garden,New York,home,Regular Season,1,0,1,0.0,4,4.0,4,1984,1984
@@ -104689,6 +104721,7 @@
 77518,Scooter McCray,Richfield Coliseum,Richfield,home,Regular Season,9,3,6,0.333,24,2.7,6,1984,1987
 77518,Scooter McCray,Salt Palace,Salt Lake City,home,Regular Season,3,0,3,0.0,9,3.0,7,1984,1987
 77518,Scooter McCray,San Diego Sports Arena,San Diego,home,Regular Season,2,0,2,0.0,12,6.0,12,1984,1984
+77518,Scooter McCray,Seattle Center Coliseum,Seattle,home,Playoffs,1,1,0,1.0,0,0.0,0,1984,1984
 77518,Scooter McCray,The Forum,Inglewood,home,Regular Season,1,0,1,0.0,2,2.0,2,1984,1984
 77518,Scooter McCray,The Omni,Atlanta,home,Regular Season,2,0,2,0.0,5,2.5,5,1987,1987
 77518,Scooter McCray,The Spectrum,Philadelphia,home,Regular Season,2,0,2,0.0,4,2.0,2,1984,1987
@@ -107604,7 +107637,7 @@
 77626,Sidney Moncrief,Izod Center,East Rutherford,home,Regular Season,20,10,10,0.5,317,15.8,29,1982,1991
 77626,Sidney Moncrief,Kemper Arena,Kansas City,home,Regular Season,4,2,2,0.5,91,22.8,37,1981,1985
 77626,Sidney Moncrief,KeyArena,Seattle,home,Regular Season,2,1,1,0.5,32,16.0,21,1986,1991
-77626,Sidney Moncrief,Kingdome,Seattle,home,Playoffs,4,2,2,0.5,61,15.2,18,1980,1980
+77626,Sidney Moncrief,Kingdome,Seattle,home,Playoffs,1,1,0,1.0,14,14.0,14,1980,1980
 77626,Sidney Moncrief,Kingdome,Seattle,home,Regular Season,8,3,5,0.375,137,17.1,34,1980,1985
 77626,Sidney Moncrief,LA Memorial Sports Arena,Los Angeles,home,Regular Season,3,2,1,0.667,51,17.0,24,1985,1988
 77626,Sidney Moncrief,MECCA Arena,Milwaukee,home,Playoffs,39,25,14,0.641,711,18.2,34,1980,1988
@@ -107622,6 +107655,7 @@
 77626,Sidney Moncrief,Rutgers Athletic Center,Piscataway,home,Regular Season,4,3,1,0.75,62,15.5,23,1980,1981
 77626,Sidney Moncrief,Salt Palace,Salt Lake City,home,Regular Season,11,8,3,0.727,168,15.3,32,1980,1991
 77626,Sidney Moncrief,San Diego Sports Arena,San Diego,home,Regular Season,7,5,2,0.714,100,14.3,23,1980,1984
+77626,Sidney Moncrief,Seattle Center Coliseum,Seattle,home,Playoffs,3,1,2,0.333,47,15.7,18,1980,1980
 77626,Sidney Moncrief,Sleep Train Arena,Sacramento,home,Regular Season,1,1,0,1.0,10,10.0,10,1991,1991
 77626,Sidney Moncrief,Target Center,Minneapolis,home,Regular Season,1,0,1,0.0,3,3.0,3,1991,1991
 77626,Sidney Moncrief,The Forum,Inglewood,home,Regular Season,12,3,9,0.25,146,12.2,20,1980,1991
@@ -108376,12 +108410,12 @@
 76981,Spencer Haywood,Cobo Arena,Detroit,home,Playoffs,1,0,1,0.0,10,10.0,10,1975,1975
 76981,Spencer Haywood,Cobo Arena,Detroit,home,Regular Season,13,8,5,0.615,300,23.1,33,1971,1978
 76981,Spencer Haywood,Cow Palace,San Francisco,home,Regular Season,2,0,2,0.0,49,24.5,26,1971,1971
+76981,Spencer Haywood,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,2,0,1.0,4,2.0,4,1980,1980
 76981,Spencer Haywood,HemisFair Arena,San Antonio,home,Regular Season,6,2,4,0.333,56,9.3,12,1978,1983
 76981,Spencer Haywood,Hofheinz Pavilion,Houston,home,Regular Season,7,3,4,0.429,193,27.6,38,1972,1975
 76981,Spencer Haywood,Izod Center,East Rutherford,home,Playoffs,1,1,0,1.0,14,14.0,14,1982,1982
 76981,Spencer Haywood,Izod Center,East Rutherford,home,Regular Season,4,1,3,0.25,51,12.8,14,1982,1983
 76981,Spencer Haywood,Kemper Arena,Kansas City,home,Regular Season,7,4,3,0.571,93,13.3,22,1976,1983
-76981,Spencer Haywood,Kingdome,Seattle,home,Playoffs,2,2,0,1.0,4,2.0,4,1980,1980
 76981,Spencer Haywood,Kingdome,Seattle,home,Regular Season,6,2,4,0.333,62,10.3,17,1979,1983
 76981,Spencer Haywood,Louisiana Superdome,New Orleans,home,Regular Season,22,10,12,0.455,511,23.2,46,1976,1979
 76981,Spencer Haywood,MECCA Arena,Milwaukee,home,Regular Season,24,6,18,0.25,426,17.8,37,1971,1983
@@ -109505,7 +109539,7 @@
 76971,Steve Hawes,Hofheinz Pavilion,Houston,home,Regular Season,13,8,5,0.615,100,7.7,20,1975,1975
 76971,Steve Hawes,Izod Center,East Rutherford,home,Regular Season,5,2,3,0.4,39,7.8,12,1982,1984
 76971,Steve Hawes,Kemper Arena,Kansas City,home,Regular Season,11,7,4,0.636,89,8.1,24,1976,1984
-76971,Steve Hawes,Kingdome,Seattle,home,Playoffs,3,1,2,0.333,9,3.0,4,1983,1984
+76971,Steve Hawes,Kingdome,Seattle,home,Playoffs,2,0,2,0.0,7,3.5,4,1983,1984
 76971,Steve Hawes,Kingdome,Seattle,home,Regular Season,61,44,17,0.721,322,5.3,16,1979,1984
 76971,Steve Hawes,Louisiana Superdome,New Orleans,home,Regular Season,5,1,4,0.2,71,14.2,27,1976,1979
 76971,Steve Hawes,MECCA Arena,Milwaukee,home,Regular Season,15,4,11,0.267,127,8.5,19,1975,1984
@@ -109525,6 +109559,7 @@
 76971,Steve Hawes,Rutgers Athletic Center,Piscataway,home,Regular Season,10,5,5,0.5,143,14.3,24,1978,1981
 76971,Steve Hawes,Salt Palace,Salt Lake City,home,Regular Season,5,4,1,0.8,38,7.6,12,1980,1984
 76971,Steve Hawes,San Diego Sports Arena,San Diego,home,Regular Season,9,3,6,0.333,72,8.0,19,1979,1984
+76971,Steve Hawes,Seattle Center Coliseum,Seattle,home,Playoffs,1,1,0,1.0,2,2.0,2,1984,1984
 76971,Steve Hawes,Seattle Center Coliseum,Seattle,home,Regular Season,6,3,3,0.5,39,6.5,15,1975,1977
 76971,Steve Hawes,The Forum,Inglewood,home,Regular Season,18,5,13,0.278,142,7.9,22,1975,1984
 76971,Steve Hawes,The Omni,Atlanta,home,Playoffs,7,3,4,0.429,73,10.4,20,1978,1980
@@ -114178,7 +114213,7 @@
 1472,Tom Chambers,Kemper Arena,Kansas City,home,Regular Season,10,3,7,0.3,158,15.8,30,1982,1985
 1472,Tom Chambers,KeyArena,Seattle,home,Playoffs,12,6,6,0.5,280,23.3,38,1987,1993
 1472,Tom Chambers,KeyArena,Seattle,home,Regular Season,128,81,47,0.633,2684,21.0,46,1986,1994
-1472,Tom Chambers,Kingdome,Seattle,home,Playoffs,2,1,1,0.5,25,12.5,16,1984,1984
+1472,Tom Chambers,Kingdome,Seattle,home,Playoffs,1,0,1,0.0,9,9.0,9,1984,1984
 1472,Tom Chambers,Kingdome,Seattle,home,Regular Season,87,52,35,0.598,1747,20.1,38,1982,1985
 1472,Tom Chambers,LA Memorial Sports Arena,Los Angeles,home,Regular Season,25,11,14,0.44,444,17.8,33,1985,1995
 1472,Tom Chambers,MECCA Arena,Milwaukee,home,Regular Season,7,0,7,0.0,141,20.1,35,1982,1988
@@ -114201,6 +114236,7 @@
 1472,Tom Chambers,Salt Palace,Salt Lake City,home,Playoffs,5,2,3,0.4,111,22.2,32,1990,1991
 1472,Tom Chambers,Salt Palace,Salt Lake City,home,Regular Season,22,6,16,0.273,497,22.6,38,1982,1991
 1472,Tom Chambers,San Diego Sports Arena,San Diego,home,Regular Season,84,29,55,0.345,1515,18.0,39,1982,1984
+1472,Tom Chambers,Seattle Center Coliseum,Seattle,home,Playoffs,1,1,0,1.0,16,16.0,16,1984,1984
 1472,Tom Chambers,Sleep Train Arena,Sacramento,home,Regular Season,16,12,4,0.75,289,18.1,35,1989,1995
 1472,Tom Chambers,Tacoma Dome,Tacoma,home,Regular Season,2,1,1,0.5,15,7.5,9,1995,1995
 1472,Tom Chambers,Target Center,Minneapolis,home,Regular Season,10,9,1,0.9,153,15.3,28,1991,1995
@@ -114539,9 +114575,10 @@
 77328,Tom LaGarde,Capital Centre,Landover,home,Regular Season,5,4,1,0.8,26,5.2,15,1978,1982
 77328,Tom LaGarde,Chicago Stadium,Chicago,home,Regular Season,6,2,4,0.333,41,6.8,15,1978,1981
 77328,Tom LaGarde,Cobo Arena,Detroit,home,Regular Season,2,0,2,0.0,17,8.5,10,1978,1978
+77328,Tom LaGarde,Hec Edmundson Pavilion,Seattle,home,Playoffs,2,0,2,0.0,8,4.0,6,1980,1980
 77328,Tom LaGarde,HemisFair Arena,San Antonio,home,Regular Season,6,1,5,0.167,39,6.5,16,1978,1981
 77328,Tom LaGarde,Kemper Arena,Kansas City,home,Regular Season,6,0,6,0.0,71,11.8,22,1978,1982
-77328,Tom LaGarde,Kingdome,Seattle,home,Playoffs,7,4,3,0.571,18,2.6,6,1980,1980
+77328,Tom LaGarde,Kingdome,Seattle,home,Playoffs,2,2,0,1.0,4,2.0,2,1980,1980
 77328,Tom LaGarde,Kingdome,Seattle,home,Regular Season,58,45,13,0.776,408,7.0,32,1979,1982
 77328,Tom LaGarde,Louisiana Superdome,New Orleans,home,Regular Season,2,1,1,0.5,2,1.0,2,1978,1978
 77328,Tom LaGarde,MECCA Arena,Milwaukee,home,Playoffs,6,3,3,0.5,26,4.3,7,1978,1980
@@ -114560,7 +114597,7 @@
 77328,Tom LaGarde,Rutgers Athletic Center,Piscataway,home,Regular Season,4,4,0,1.0,54,13.5,21,1978,1981
 77328,Tom LaGarde,Salt Palace,Salt Lake City,home,Regular Season,9,2,7,0.222,92,10.2,24,1980,1982
 77328,Tom LaGarde,San Diego Sports Arena,San Diego,home,Regular Season,8,1,7,0.125,81,10.1,18,1979,1982
-77328,Tom LaGarde,Seattle Center Coliseum,Seattle,home,Playoffs,2,0,2,0.0,6,3.0,6,1978,1978
+77328,Tom LaGarde,Seattle Center Coliseum,Seattle,home,Playoffs,5,2,3,0.4,12,2.4,6,1978,1980
 77328,Tom LaGarde,Seattle Center Coliseum,Seattle,home,Regular Season,2,0,2,0.0,2,1.0,2,1978,1978
 77328,Tom LaGarde,The Forum,Inglewood,home,Playoffs,3,1,2,0.333,8,2.7,6,1980,1980
 77328,Tom LaGarde,The Forum,Inglewood,home,Regular Season,9,1,8,0.111,53,5.9,17,1978,1982
@@ -120263,11 +120300,12 @@
 78442,Wally Walker,Capital Centre,Landover,home,Regular Season,8,2,6,0.25,42,5.2,8,1977,1983
 78442,Wally Walker,Chicago Stadium,Chicago,home,Regular Season,8,5,3,0.625,42,5.2,10,1977,1983
 78442,Wally Walker,Cobo Arena,Detroit,home,Regular Season,4,1,3,0.25,30,7.5,13,1977,1978
+78442,Wally Walker,Hec Edmundson Pavilion,Seattle,home,Playoffs,1,0,1,0.0,10,10.0,10,1980,1980
 78442,Wally Walker,HemisFair Arena,San Antonio,home,Playoffs,2,0,2,0.0,5,2.5,5,1982,1982
 78442,Wally Walker,HemisFair Arena,San Antonio,home,Regular Season,16,1,15,0.062,106,6.6,24,1977,1984
 78442,Wally Walker,Izod Center,East Rutherford,home,Regular Season,1,0,1,0.0,10,10.0,10,1983,1983
 78442,Wally Walker,Kemper Arena,Kansas City,home,Regular Season,15,5,10,0.333,102,6.8,17,1977,1984
-78442,Wally Walker,Kingdome,Seattle,home,Playoffs,16,10,6,0.625,83,5.2,14,1978,1982
+78442,Wally Walker,Kingdome,Seattle,home,Playoffs,13,9,4,0.692,64,4.9,14,1978,1982
 78442,Wally Walker,Kingdome,Seattle,home,Regular Season,151,104,47,0.689,1220,8.1,21,1979,1984
 78442,Wally Walker,Louisiana Superdome,New Orleans,home,Regular Season,5,1,4,0.2,29,5.8,16,1977,1979
 78442,Wally Walker,MECCA Arena,Milwaukee,home,Playoffs,3,2,1,0.667,4,1.3,2,1980,1980
@@ -120287,7 +120325,7 @@
 78442,Wally Walker,Rutgers Athletic Center,Piscataway,home,Regular Season,5,3,2,0.6,22,4.4,10,1978,1981
 78442,Wally Walker,Salt Palace,Salt Lake City,home,Regular Season,11,5,6,0.455,88,8.0,10,1980,1984
 78442,Wally Walker,San Diego Sports Arena,San Diego,home,Regular Season,15,5,10,0.333,71,4.7,12,1979,1984
-78442,Wally Walker,Seattle Center Coliseum,Seattle,home,Playoffs,12,12,0,1.0,37,3.1,11,1978,1979
+78442,Wally Walker,Seattle Center Coliseum,Seattle,home,Playoffs,14,13,1,0.929,46,3.3,11,1978,1980
 78442,Wally Walker,Seattle Center Coliseum,Seattle,home,Regular Season,37,30,7,0.811,253,6.8,18,1977,1978
 78442,Wally Walker,The Forum,Inglewood,home,Playoffs,7,3,4,0.429,9,1.3,6,1977,1980
 78442,Wally Walker,The Forum,Inglewood,home,Regular Season,17,4,13,0.235,97,5.7,16,1977,1984
