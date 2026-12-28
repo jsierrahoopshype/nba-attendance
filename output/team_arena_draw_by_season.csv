@@ -86,15 +86,15 @@
 1980,HemisFair Arena,1610612758,Kansas City,Kings,1,-2064.8
 1980,HemisFair Arena,1610612751,New Jersey,Nets,3,-2678.4
 1980,HemisFair Arena,1610612756,Phoenix,Suns,1,-2916.6
+1980,Kingdome,1610612747,Los Angeles,Lakers,2,8245.0
 1980,Kingdome,1610612738,Boston,Celtics,1,7253.2
-1980,Kingdome,1610612757,Portland,Trail Blazers,5,6781.8
 1980,Kingdome,1610612756,Phoenix,Suns,3,5449.8
 1980,Kingdome,1610612755,Philadelphia,76ers,1,3799.9
+1980,Kingdome,1610612749,Milwaukee,Bucks,4,3175.3
 1980,Kingdome,1610612765,Detroit,Pistons,1,1734.0
-1980,Kingdome,1610612747,Los Angeles,Lakers,3,1011.4
+1980,Kingdome,1610612757,Portland,Trail Blazers,5,1446.5
 1980,Kingdome,1610612764,Washington,Bullets,1,-3.9
 1980,Kingdome,1610612759,San Antonio,Spurs,1,-52.2
-1980,Kingdome,1610612749,Milwaukee,Bucks,7,-74.3
 1980,Kingdome,1610612737,Atlanta,Hawks,1,-1041.0
 1980,Kingdome,1610612744,Golden State,Warriors,3,-1762.8
 1980,Kingdome,1610612752,New York,Knicks,1,-2038.9
@@ -331,6 +331,7 @@
 1980,San Diego Sports Arena,1610612752,New York,Knicks,1,-2369.1
 1980,San Diego Sports Arena,1610612745,Houston,Rockets,1,-2458.9
 1980,San Diego Sports Arena,1610612743,Denver,Nuggets,3,-2502.3
+1980,Seattle Center Coliseum,1610612749,Milwaukee,Bucks,3,0.0
 1980,The Forum,1610612737,Atlanta,Hawks,1,3317.7
 1980,The Forum,1610612746,San Diego,Clippers,1,3317.7
 1980,The Forum,1610612764,Washington,Bullets,1,3317.7
@@ -1944,7 +1945,7 @@
 1984,Kingdome,1610612762,Utah,Jazz,3,1541.5
 1984,Kingdome,1610612754,Indiana,Pacers,1,1272.3
 1984,Kingdome,1610612744,Golden State,Warriors,3,624.3
-1984,Kingdome,1610612742,Dallas,Mavericks,5,-163.6
+1984,Kingdome,1610612742,Dallas,Mavericks,3,-272.6
 1984,Kingdome,1610612741,Chicago,Bulls,1,-517.4
 1984,Kingdome,1610612746,San Diego,Clippers,3,-884.6
 1984,Kingdome,1610612745,Houston,Rockets,2,-1036.8
