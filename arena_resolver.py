@@ -13,6 +13,10 @@ Two-tier resolution, split strictly by season:
      is unresolved (counted by the coverage report / 2% gate) — it never falls
      back to arenaId.
 
+Single pre-2007 games played away from the team's main building that season (e.g.
+the 1978 Finals game the Sonics moved to the Kingdome) are listed by gameId in
+data/arena_game_overrides_pre2007.csv, which wins over the team-season row.
+
 If data/arena_mapping_pre2007.csv is absent, tier 2 is inert and callers keep
 their current 2007+ behavior — nothing breaks.
 
@@ -78,7 +82,7 @@ def clean_person_id(df, source=""):
 
 class ArenaResolver:
     def __init__(self, id_building, id_city, id_type, pre2007_index, has_pre2007,
-                 pre2007_lo=PRE2007_SEASON_LO):
+                 pre2007_lo=PRE2007_SEASON_LO, game_overrides=None):
         self.id_building = id_building      # arenaId -> building
         self.id_city = id_city              # arenaId -> city
         self.id_type = id_type              # arenaId -> type (home/neutral/bubble)
@@ -89,6 +93,7 @@ class ArenaResolver:
         # hardcoded constant. Every caller that needs "how far back does tier 2 go"
         # should read this, not PRE2007_SEASON_LO directly.
         self.pre2007_lo = pre2007_lo
+        self.game_overrides = game_overrides or {}   # gameId -> (building, city), pre-2007 only
 
     # ---- tier 2 lookup for one (city, name, season) ----
     def _pre2007_lookup(self, city, name, season):
@@ -134,6 +139,12 @@ class ArenaResolver:
                 keys = list(zip(sub["hometeamCity"], sub["hometeamName"], sub["season"].astype(int)))
                 g.loc[pre, "building"] = [resolved[k][0] for k in keys]
                 g.loc[pre, "city"] = [resolved[k][1] for k in keys]
+                if self.game_overrides:
+                    gid = pd.to_numeric(g["gameId"], errors="coerce")
+                    for game_id, (bld, bcity) in self.game_overrides.items():
+                        hit = pre & (gid == game_id)
+                        g.loc[hit, "building"] = bld
+                        g.loc[hit, "city"] = bcity
                 # pre-2007 rows resolved via a team's home arena are home games
                 g.loc[pre & g["building"].notna(), "buildingType"] = "home"
         return g
@@ -203,8 +214,13 @@ def load_arena_resolver(data_dir):
         # change anywhere — every caller reads this off the resolver instance.
         if len(p):
             pre2007_lo = int(p["first_season"].min())
+    game_overrides = {}
+    overrides_path = os.path.join(data_dir, "arena_game_overrides_pre2007.csv")
+    if os.path.exists(overrides_path):
+        for r in pd.read_csv(overrides_path).itertuples(index=False):
+            game_overrides[int(r.gameId)] = (r.building, r.city)
     return ArenaResolver(id_building, id_city, id_type, dict(pre2007_index), has_pre2007,
-                          pre2007_lo)
+                          pre2007_lo, game_overrides)
 
 
 def _selftest():
@@ -263,6 +279,13 @@ def _selftest():
     R_deep = ArenaResolver(id_building, id_city, id_type, pre_deep, True, pre2007_lo=1962)
     a_deep = R_deep.attach(g_deep).set_index("gameId")
     assert a_deep.loc[5, "building"] == "Kiel Auditorium", a_deep.loc[5, "building"]
+
+    # A single-game override beats the team-season row, and only for that game.
+    R_ov = ArenaResolver(id_building, id_city, id_type, pre, True,
+                         game_overrides={1: ("Other Arena", "Chicago"), 4: ("Other Arena", "Chicago")})
+    a_ov = R_ov.attach(g).set_index("gameId")
+    assert a_ov.loc[1, "building"] == "Other Arena" and a_ov.loc[2, "building"] == "Boston Garden"
+    assert a_ov.loc[4, "building"] == "United Center", "overrides are pre-2007 only"
 
     print("arena_resolver self-test: OK (pre-2007 ignores backfilled arenaId; "
           "2007+ unchanged; misses counted, never fall back; pre2007_lo actually "
