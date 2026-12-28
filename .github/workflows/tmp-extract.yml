@@ -1,0 +1,34 @@
+name: Temporary extract 1976-79
+on:
+  push:
+    branches: ['claude/keen-fermat-71mt4r']
+permissions:
+  contents: read
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pandas kagglehub
+      - run: |
+          python3 - <<'PY'
+          import kagglehub, pandas as pd
+          g = pd.read_csv("data/Games.csv", low_memory=False)
+          d = pd.to_datetime(g.gameDate, errors="coerce")
+          s = d.dt.year + (d.dt.month >= 8)
+          ids = set(g[s.between(1976, 1979)].gameId)
+          p = kagglehub.dataset_download("eoinamoore/historical-nba-data-and-player-box-scores", path="PlayerStatistics.csv")
+          parts = [c[c.gameId.isin(ids)] for c in pd.read_csv(p, chunksize=200000, low_memory=False)]
+          out = pd.concat(parts)
+          print(len(ids), len(out), out.gameId.nunique())
+          out.to_csv("extract.csv", index=False)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extract
+          retention-days: 1
+          path: extract.csv
