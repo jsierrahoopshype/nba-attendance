@@ -672,6 +672,7 @@
 1610612755,Philadelphia,76ers,Kiel Auditorium,St. Louis,home,Regular Season,1966,5,2,3,0.4
 1610612755,Philadelphia,76ers,Kiel Auditorium,St. Louis,home,Regular Season,1967,3,2,1,0.667
 1610612755,Philadelphia,76ers,Kiel Auditorium,St. Louis,home,Regular Season,1968,3,2,1,0.667
+1610612755,Philadelphia,76ers,Kingdome,Seattle,home,Regular Season,1979,2,1,1,0.5
 1610612755,Philadelphia,76ers,Kingdome,Seattle,home,Regular Season,1980,1,1,0,1.0
 1610612755,Philadelphia,76ers,Kingdome,Seattle,home,Regular Season,1981,1,1,0,1.0
 1610612755,Philadelphia,76ers,Kingdome,Seattle,home,Regular Season,1982,1,1,0,1.0
@@ -1203,6 +1204,9 @@
 1610612755,Philadelphia,76ers,Seattle Center Coliseum,Seattle,home,Regular Season,1973,2,1,1,0.5
 1610612755,Philadelphia,76ers,Seattle Center Coliseum,Seattle,home,Regular Season,1974,2,0,2,0.0
 1610612755,Philadelphia,76ers,Seattle Center Coliseum,Seattle,home,Regular Season,1975,2,1,1,0.5
+1610612755,Philadelphia,76ers,Seattle Center Coliseum,Seattle,home,Regular Season,1976,2,0,2,0.0
+1610612755,Philadelphia,76ers,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,1,1,0.5
+1610612755,Philadelphia,76ers,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,1,1,0.5
 1610612755,Philadelphia,76ers,SkyDome,Toronto,home,Regular Season,1996,2,1,1,0.5
 1610612755,Philadelphia,76ers,SkyDome,Toronto,home,Regular Season,1997,2,0,2,0.0
 1610612755,Philadelphia,76ers,SkyDome,Toronto,home,Regular Season,1998,2,1,1,0.5
@@ -2285,6 +2289,7 @@
 1610612749,Milwaukee,Bucks,Kia Center,Orlando,home,Regular Season,2025,1,1,0,1.0
 1610612749,Milwaukee,Bucks,Kia Center,Orlando,home,Regular Season,2026,2,1,1,0.5
 1610612749,Milwaukee,Bucks,Kingdome,Seattle,home,Playoffs,1980,4,2,2,0.5
+1610612749,Milwaukee,Bucks,Kingdome,Seattle,home,Regular Season,1979,2,0,2,0.0
 1610612749,Milwaukee,Bucks,Kingdome,Seattle,home,Regular Season,1980,3,1,2,0.333
 1610612749,Milwaukee,Bucks,Kingdome,Seattle,home,Regular Season,1981,1,1,0,1.0
 1610612749,Milwaukee,Bucks,Kingdome,Seattle,home,Regular Season,1982,1,0,1,0.0
@@ -2791,6 +2796,9 @@
 1610612749,Milwaukee,Bucks,Seattle Center Coliseum,Seattle,home,Regular Season,1973,3,2,1,0.667
 1610612749,Milwaukee,Bucks,Seattle Center Coliseum,Seattle,home,Regular Season,1974,3,1,2,0.333
 1610612749,Milwaukee,Bucks,Seattle Center Coliseum,Seattle,home,Regular Season,1975,2,0,2,0.0
+1610612749,Milwaukee,Bucks,Seattle Center Coliseum,Seattle,home,Regular Season,1976,3,1,2,0.333
+1610612749,Milwaukee,Bucks,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,0,2,0.0
+1610612749,Milwaukee,Bucks,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,0,2,0.0
 1610612749,Milwaukee,Bucks,SkyDome,Toronto,home,Regular Season,1996,2,1,1,0.5
 1610612749,Milwaukee,Bucks,SkyDome,Toronto,home,Regular Season,1997,2,1,1,0.5
 1610612749,Milwaukee,Bucks,SkyDome,Toronto,home,Regular Season,1998,2,1,1,0.5
@@ -3860,6 +3868,7 @@
 1610612741,Chicago,Bulls,Kiel Auditorium,St. Louis,home,Playoffs,1967,2,0,2,0.0
 1610612741,Chicago,Bulls,Kiel Auditorium,St. Louis,home,Regular Season,1967,4,2,2,0.5
 1610612741,Chicago,Bulls,Kiel Auditorium,St. Louis,home,Regular Season,1968,5,1,4,0.2
+1610612741,Chicago,Bulls,Kingdome,Seattle,home,Regular Season,1979,2,0,2,0.0
 1610612741,Chicago,Bulls,Kingdome,Seattle,home,Regular Season,1980,3,1,2,0.333
 1610612741,Chicago,Bulls,Kingdome,Seattle,home,Regular Season,1981,1,0,1,0.0
 1610612741,Chicago,Bulls,Kingdome,Seattle,home,Regular Season,1982,1,0,1,0.0
@@ -4369,6 +4378,9 @@
 1610612741,Chicago,Bulls,Seattle Center Coliseum,Seattle,home,Regular Season,1973,3,2,1,0.667
 1610612741,Chicago,Bulls,Seattle Center Coliseum,Seattle,home,Regular Season,1974,3,2,1,0.667
 1610612741,Chicago,Bulls,Seattle Center Coliseum,Seattle,home,Regular Season,1975,2,2,0,1.0
+1610612741,Chicago,Bulls,Seattle Center Coliseum,Seattle,home,Regular Season,1976,3,0,3,0.0
+1610612741,Chicago,Bulls,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,0,2,0.0
+1610612741,Chicago,Bulls,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,1,1,0.5
 1610612741,Chicago,Bulls,SkyDome,Toronto,home,Regular Season,1996,2,1,1,0.5
 1610612741,Chicago,Bulls,SkyDome,Toronto,home,Regular Season,1997,2,1,1,0.5
 1610612741,Chicago,Bulls,SkyDome,Toronto,home,Regular Season,1998,2,2,0,1.0
@@ -5394,6 +5406,7 @@
 1610612739,Cleveland,Cavaliers,Kia Center,Orlando,home,Regular Season,2024,2,1,1,0.5
 1610612739,Cleveland,Cavaliers,Kia Center,Orlando,home,Regular Season,2025,1,1,0,1.0
 1610612739,Cleveland,Cavaliers,Kia Center,Orlando,home,Regular Season,2026,2,1,1,0.5
+1610612739,Cleveland,Cavaliers,Kingdome,Seattle,home,Regular Season,1979,2,1,1,0.5
 1610612739,Cleveland,Cavaliers,Kingdome,Seattle,home,Regular Season,1980,1,0,1,0.0
 1610612739,Cleveland,Cavaliers,Kingdome,Seattle,home,Regular Season,1981,1,0,1,0.0
 1610612739,Cleveland,Cavaliers,Kingdome,Seattle,home,Regular Season,1982,1,0,1,0.0
@@ -5903,6 +5916,9 @@
 1610612739,Cleveland,Cavaliers,Seattle Center Coliseum,Seattle,home,Regular Season,1973,2,1,1,0.5
 1610612739,Cleveland,Cavaliers,Seattle Center Coliseum,Seattle,home,Regular Season,1974,2,0,2,0.0
 1610612739,Cleveland,Cavaliers,Seattle Center Coliseum,Seattle,home,Regular Season,1975,2,1,1,0.5
+1610612739,Cleveland,Cavaliers,Seattle Center Coliseum,Seattle,home,Regular Season,1976,2,1,1,0.5
+1610612739,Cleveland,Cavaliers,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,1,1,0.5
+1610612739,Cleveland,Cavaliers,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,1,1,0.5
 1610612739,Cleveland,Cavaliers,SkyDome,Toronto,home,Regular Season,1996,2,2,0,1.0
 1610612739,Cleveland,Cavaliers,SkyDome,Toronto,home,Regular Season,1997,2,1,1,0.5
 1610612739,Cleveland,Cavaliers,SkyDome,Toronto,home,Regular Season,1998,2,2,0,1.0
@@ -7009,6 +7025,7 @@
 1610612738,Boston,Celtics,Kiel Auditorium,St. Louis,home,Regular Season,1966,5,2,3,0.4
 1610612738,Boston,Celtics,Kiel Auditorium,St. Louis,home,Regular Season,1967,6,3,3,0.5
 1610612738,Boston,Celtics,Kiel Auditorium,St. Louis,home,Regular Season,1968,4,1,3,0.25
+1610612738,Boston,Celtics,Kingdome,Seattle,home,Regular Season,1979,2,0,2,0.0
 1610612738,Boston,Celtics,Kingdome,Seattle,home,Regular Season,1980,1,0,1,0.0
 1610612738,Boston,Celtics,Kingdome,Seattle,home,Regular Season,1981,1,0,1,0.0
 1610612738,Boston,Celtics,Kingdome,Seattle,home,Regular Season,1982,1,0,1,0.0
@@ -7549,6 +7566,9 @@
 1610612738,Boston,Celtics,Seattle Center Coliseum,Seattle,home,Regular Season,1973,2,2,0,1.0
 1610612738,Boston,Celtics,Seattle Center Coliseum,Seattle,home,Regular Season,1974,2,1,1,0.5
 1610612738,Boston,Celtics,Seattle Center Coliseum,Seattle,home,Regular Season,1975,2,1,1,0.5
+1610612738,Boston,Celtics,Seattle Center Coliseum,Seattle,home,Regular Season,1976,2,1,1,0.5
+1610612738,Boston,Celtics,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,1,1,0.5
+1610612738,Boston,Celtics,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,0,2,0.0
 1610612738,Boston,Celtics,SkyDome,Toronto,home,Regular Season,1996,2,1,1,0.5
 1610612738,Boston,Celtics,SkyDome,Toronto,home,Regular Season,1997,2,2,0,1.0
 1610612738,Boston,Celtics,SkyDome,Toronto,home,Regular Season,1998,2,2,0,1.0
@@ -8604,6 +8624,7 @@
 1610612746,LA,Clippers,Kia Center,Orlando,home,Regular Season,2024,1,1,0,1.0
 1610612746,LA,Clippers,Kia Center,Orlando,home,Regular Season,2025,1,1,0,1.0
 1610612746,LA,Clippers,Kia Center,Orlando,home,Regular Season,2026,1,0,1,0.0
+1610612746,LA,Clippers,Kingdome,Seattle,home,Regular Season,1979,2,1,1,0.5
 1610612746,LA,Clippers,Kingdome,Seattle,home,Regular Season,1980,3,0,3,0.0
 1610612746,LA,Clippers,Kingdome,Seattle,home,Regular Season,1981,3,2,1,0.667
 1610612746,LA,Clippers,Kingdome,Seattle,home,Regular Season,1982,3,0,3,0.0
@@ -9087,6 +9108,9 @@
 1610612746,LA,Clippers,Seattle Center Coliseum,Seattle,home,Regular Season,1973,2,1,1,0.5
 1610612746,LA,Clippers,Seattle Center Coliseum,Seattle,home,Regular Season,1974,2,1,1,0.5
 1610612746,LA,Clippers,Seattle Center Coliseum,Seattle,home,Regular Season,1975,2,1,1,0.5
+1610612746,LA,Clippers,Seattle Center Coliseum,Seattle,home,Regular Season,1976,2,1,1,0.5
+1610612746,LA,Clippers,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,1,1,0.5
+1610612746,LA,Clippers,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,0,2,0.0
 1610612746,LA,Clippers,SkyDome,Toronto,home,Regular Season,1996,1,0,1,0.0
 1610612746,LA,Clippers,SkyDome,Toronto,home,Regular Season,1997,1,1,0,1.0
 1610612746,LA,Clippers,SkyDome,Toronto,home,Regular Season,1998,1,0,1,0.0
@@ -11061,6 +11085,7 @@
 1610612737,Atlanta,Hawks,Kiel Auditorium,St. Louis,home,Regular Season,1966,39,29,10,0.744
 1610612737,Atlanta,Hawks,Kiel Auditorium,St. Louis,home,Regular Season,1967,39,27,12,0.692
 1610612737,Atlanta,Hawks,Kiel Auditorium,St. Louis,home,Regular Season,1968,41,34,7,0.829
+1610612737,Atlanta,Hawks,Kingdome,Seattle,home,Regular Season,1979,2,0,2,0.0
 1610612737,Atlanta,Hawks,Kingdome,Seattle,home,Regular Season,1980,1,0,1,0.0
 1610612737,Atlanta,Hawks,Kingdome,Seattle,home,Regular Season,1981,1,0,1,0.0
 1610612737,Atlanta,Hawks,Kingdome,Seattle,home,Regular Season,1982,1,1,0,1.0
@@ -11580,6 +11605,9 @@
 1610612737,Atlanta,Hawks,Seattle Center Coliseum,Seattle,home,Regular Season,1973,2,1,1,0.5
 1610612737,Atlanta,Hawks,Seattle Center Coliseum,Seattle,home,Regular Season,1974,2,2,0,1.0
 1610612737,Atlanta,Hawks,Seattle Center Coliseum,Seattle,home,Regular Season,1975,2,1,1,0.5
+1610612737,Atlanta,Hawks,Seattle Center Coliseum,Seattle,home,Regular Season,1976,2,0,2,0.0
+1610612737,Atlanta,Hawks,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,1,1,0.5
+1610612737,Atlanta,Hawks,Seattle Center Coliseum,Seattle,home,Regular Season,1978,1,0,1,0.0
 1610612737,Atlanta,Hawks,SkyDome,Toronto,home,Regular Season,1996,2,2,0,1.0
 1610612737,Atlanta,Hawks,SkyDome,Toronto,home,Regular Season,1997,2,2,0,1.0
 1610612737,Atlanta,Hawks,SkyDome,Toronto,home,Regular Season,1998,2,2,0,1.0
@@ -14778,6 +14806,7 @@
 1610612762,Utah,Jazz,Kia Center,Orlando,home,Regular Season,2024,1,0,1,0.0
 1610612762,Utah,Jazz,Kia Center,Orlando,home,Regular Season,2025,1,1,0,1.0
 1610612762,Utah,Jazz,Kia Center,Orlando,home,Regular Season,2026,1,0,1,0.0
+1610612762,Utah,Jazz,Kingdome,Seattle,home,Regular Season,1979,2,0,2,0.0
 1610612762,Utah,Jazz,Kingdome,Seattle,home,Regular Season,1980,3,0,3,0.0
 1610612762,Utah,Jazz,Kingdome,Seattle,home,Regular Season,1981,2,1,1,0.5
 1610612762,Utah,Jazz,Kingdome,Seattle,home,Regular Season,1982,3,0,3,0.0
@@ -15255,6 +15284,9 @@
 1610612762,Utah,Jazz,Scotiabank Arena,Toronto,home,Regular Season,2025,1,0,1,0.0
 1610612762,Utah,Jazz,Scotiabank Arena,Toronto,home,Regular Season,2026,1,0,1,0.0
 1610612762,Utah,Jazz,Seattle Center Coliseum,Seattle,home,Regular Season,1975,2,0,2,0.0
+1610612762,Utah,Jazz,Seattle Center Coliseum,Seattle,home,Regular Season,1976,2,0,2,0.0
+1610612762,Utah,Jazz,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,0,2,0.0
+1610612762,Utah,Jazz,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,0,2,0.0
 1610612762,Utah,Jazz,SkyDome,Toronto,home,Regular Season,1996,1,1,0,1.0
 1610612762,Utah,Jazz,SkyDome,Toronto,home,Regular Season,1997,1,0,1,0.0
 1610612762,Utah,Jazz,SkyDome,Toronto,home,Regular Season,1998,1,1,0,1.0
@@ -16313,6 +16345,7 @@
 1610612758,Sacramento,Kings,Kiel Auditorium,St. Louis,home,Regular Season,1966,4,1,3,0.25
 1610612758,Sacramento,Kings,Kiel Auditorium,St. Louis,home,Regular Season,1967,4,1,3,0.25
 1610612758,Sacramento,Kings,Kiel Auditorium,St. Louis,home,Regular Season,1968,3,0,3,0.0
+1610612758,Sacramento,Kings,Kingdome,Seattle,home,Regular Season,1979,2,0,2,0.0
 1610612758,Sacramento,Kings,Kingdome,Seattle,home,Regular Season,1980,3,1,2,0.333
 1610612758,Sacramento,Kings,Kingdome,Seattle,home,Regular Season,1981,3,1,2,0.333
 1610612758,Sacramento,Kings,Kingdome,Seattle,home,Regular Season,1982,2,1,1,0.5
@@ -16825,6 +16858,9 @@
 1610612758,Sacramento,Kings,Seattle Center Coliseum,Seattle,home,Regular Season,1973,3,2,1,0.667
 1610612758,Sacramento,Kings,Seattle Center Coliseum,Seattle,home,Regular Season,1974,3,1,2,0.333
 1610612758,Sacramento,Kings,Seattle Center Coliseum,Seattle,home,Regular Season,1975,2,1,1,0.5
+1610612758,Sacramento,Kings,Seattle Center Coliseum,Seattle,home,Regular Season,1976,2,1,1,0.5
+1610612758,Sacramento,Kings,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,0,2,0.0
+1610612758,Sacramento,Kings,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,1,1,0.5
 1610612758,Sacramento,Kings,SkyDome,Toronto,home,Regular Season,1996,1,1,0,1.0
 1610612758,Sacramento,Kings,SkyDome,Toronto,home,Regular Season,1997,1,1,0,1.0
 1610612758,Sacramento,Kings,SkyDome,Toronto,home,Regular Season,1998,1,0,1,0.0
@@ -17903,6 +17939,7 @@
 1610612752,New York,Knicks,Kiel Auditorium,St. Louis,home,Regular Season,1966,6,1,5,0.167
 1610612752,New York,Knicks,Kiel Auditorium,St. Louis,home,Regular Season,1967,5,1,4,0.2
 1610612752,New York,Knicks,Kiel Auditorium,St. Louis,home,Regular Season,1968,3,0,3,0.0
+1610612752,New York,Knicks,Kingdome,Seattle,home,Regular Season,1979,2,1,1,0.5
 1610612752,New York,Knicks,Kingdome,Seattle,home,Regular Season,1980,1,0,1,0.0
 1610612752,New York,Knicks,Kingdome,Seattle,home,Regular Season,1981,1,1,0,1.0
 1610612752,New York,Knicks,Kingdome,Seattle,home,Regular Season,1982,1,0,1,0.0
@@ -18454,6 +18491,9 @@
 1610612752,New York,Knicks,Seattle Center Coliseum,Seattle,home,Regular Season,1973,2,2,0,1.0
 1610612752,New York,Knicks,Seattle Center Coliseum,Seattle,home,Regular Season,1974,2,2,0,1.0
 1610612752,New York,Knicks,Seattle Center Coliseum,Seattle,home,Regular Season,1975,2,1,1,0.5
+1610612752,New York,Knicks,Seattle Center Coliseum,Seattle,home,Regular Season,1976,2,0,2,0.0
+1610612752,New York,Knicks,Seattle Center Coliseum,Seattle,home,Regular Season,1977,1,0,1,0.0
+1610612752,New York,Knicks,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,1,1,0.5
 1610612752,New York,Knicks,SkyDome,Toronto,home,Regular Season,1996,2,2,0,1.0
 1610612752,New York,Knicks,SkyDome,Toronto,home,Regular Season,1997,2,2,0,1.0
 1610612752,New York,Knicks,SkyDome,Toronto,home,Regular Season,1998,2,2,0,1.0
@@ -19585,7 +19625,9 @@
 1610612747,Los Angeles,Lakers,Kiel Auditorium,St. Louis,home,Regular Season,1966,4,2,2,0.5
 1610612747,Los Angeles,Lakers,Kiel Auditorium,St. Louis,home,Regular Season,1967,4,2,2,0.5
 1610612747,Los Angeles,Lakers,Kiel Auditorium,St. Louis,home,Regular Season,1968,3,2,1,0.667
+1610612747,Los Angeles,Lakers,Kingdome,Seattle,home,Playoffs,1979,2,0,2,0.0
 1610612747,Los Angeles,Lakers,Kingdome,Seattle,home,Playoffs,1980,2,2,0,1.0
+1610612747,Los Angeles,Lakers,Kingdome,Seattle,home,Regular Season,1979,2,1,1,0.5
 1610612747,Los Angeles,Lakers,Kingdome,Seattle,home,Regular Season,1980,3,1,2,0.333
 1610612747,Los Angeles,Lakers,Kingdome,Seattle,home,Regular Season,1981,3,3,0,1.0
 1610612747,Los Angeles,Lakers,Kingdome,Seattle,home,Regular Season,1982,3,2,1,0.667
@@ -20123,6 +20165,8 @@
 1610612747,Los Angeles,Lakers,Scotiabank Arena,Toronto,home,Regular Season,2024,1,1,0,1.0
 1610612747,Los Angeles,Lakers,Scotiabank Arena,Toronto,home,Regular Season,2025,1,1,0,1.0
 1610612747,Los Angeles,Lakers,Scotiabank Arena,Toronto,home,Regular Season,2026,1,1,0,1.0
+1610612747,Los Angeles,Lakers,Seattle Center Coliseum,Seattle,home,Playoffs,1978,2,0,2,0.0
+1610612747,Los Angeles,Lakers,Seattle Center Coliseum,Seattle,home,Playoffs,1979,1,0,1,0.0
 1610612747,Los Angeles,Lakers,Seattle Center Coliseum,Seattle,home,Regular Season,1968,4,0,4,0.0
 1610612747,Los Angeles,Lakers,Seattle Center Coliseum,Seattle,home,Regular Season,1969,3,2,1,0.667
 1610612747,Los Angeles,Lakers,Seattle Center Coliseum,Seattle,home,Regular Season,1970,3,3,0,1.0
@@ -20131,6 +20175,9 @@
 1610612747,Los Angeles,Lakers,Seattle Center Coliseum,Seattle,home,Regular Season,1973,3,3,0,1.0
 1610612747,Los Angeles,Lakers,Seattle Center Coliseum,Seattle,home,Regular Season,1974,3,2,1,0.667
 1610612747,Los Angeles,Lakers,Seattle Center Coliseum,Seattle,home,Regular Season,1975,4,0,4,0.0
+1610612747,Los Angeles,Lakers,Seattle Center Coliseum,Seattle,home,Regular Season,1976,3,1,2,0.333
+1610612747,Los Angeles,Lakers,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,1,1,0.5
+1610612747,Los Angeles,Lakers,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,1,1,0.5
 1610612747,Los Angeles,Lakers,SkyDome,Toronto,home,Regular Season,1996,1,1,0,1.0
 1610612747,Los Angeles,Lakers,SkyDome,Toronto,home,Regular Season,1997,1,0,1,0.0
 1610612747,Los Angeles,Lakers,SkyDome,Toronto,home,Regular Season,1998,1,1,0,1.0
@@ -23551,6 +23598,7 @@
 1610612751,Brooklyn,Nets,Kia Center,Orlando,home,Regular Season,2024,2,0,2,0.0
 1610612751,Brooklyn,Nets,Kia Center,Orlando,home,Regular Season,2025,2,0,2,0.0
 1610612751,Brooklyn,Nets,Kia Center,Orlando,home,Regular Season,2026,2,0,2,0.0
+1610612751,Brooklyn,Nets,Kingdome,Seattle,home,Regular Season,1979,2,0,2,0.0
 1610612751,Brooklyn,Nets,Kingdome,Seattle,home,Regular Season,1980,1,1,0,1.0
 1610612751,Brooklyn,Nets,Kingdome,Seattle,home,Regular Season,1981,1,0,1,0.0
 1610612751,Brooklyn,Nets,Kingdome,Seattle,home,Regular Season,1982,1,0,1,0.0
@@ -24001,6 +24049,8 @@
 1610612751,Brooklyn,Nets,Scotiabank Arena,Toronto,home,Regular Season,2024,2,1,1,0.5
 1610612751,Brooklyn,Nets,Scotiabank Arena,Toronto,home,Regular Season,2025,2,1,1,0.5
 1610612751,Brooklyn,Nets,Scotiabank Arena,Toronto,home,Regular Season,2026,2,0,2,0.0
+1610612751,Brooklyn,Nets,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,1,1,0.5
+1610612751,Brooklyn,Nets,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,1,1,0.5
 1610612751,Brooklyn,Nets,SkyDome,Toronto,home,Regular Season,1996,2,0,2,0.0
 1610612751,Brooklyn,Nets,SkyDome,Toronto,home,Regular Season,1997,1,0,1,0.0
 1610612751,Brooklyn,Nets,SkyDome,Toronto,home,Regular Season,1998,2,2,0,1.0
@@ -24950,6 +25000,7 @@
 1610612743,Denver,Nuggets,Kia Center,Orlando,home,Regular Season,2024,1,0,1,0.0
 1610612743,Denver,Nuggets,Kia Center,Orlando,home,Regular Season,2025,1,1,0,1.0
 1610612743,Denver,Nuggets,Kia Center,Orlando,home,Regular Season,2026,1,0,1,0.0
+1610612743,Denver,Nuggets,Kingdome,Seattle,home,Regular Season,1979,2,2,0,1.0
 1610612743,Denver,Nuggets,Kingdome,Seattle,home,Regular Season,1980,3,0,3,0.0
 1610612743,Denver,Nuggets,Kingdome,Seattle,home,Regular Season,1981,3,1,2,0.333
 1610612743,Denver,Nuggets,Kingdome,Seattle,home,Regular Season,1982,2,1,1,0.5
@@ -25416,6 +25467,9 @@
 1610612743,Denver,Nuggets,Scotiabank Arena,Toronto,home,Regular Season,2024,1,1,0,1.0
 1610612743,Denver,Nuggets,Scotiabank Arena,Toronto,home,Regular Season,2025,1,1,0,1.0
 1610612743,Denver,Nuggets,Scotiabank Arena,Toronto,home,Regular Season,2026,1,1,0,1.0
+1610612743,Denver,Nuggets,Seattle Center Coliseum,Seattle,home,Playoffs,1978,3,0,3,0.0
+1610612743,Denver,Nuggets,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,2,0,1.0
+1610612743,Denver,Nuggets,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,0,2,0.0
 1610612743,Denver,Nuggets,SkyDome,Toronto,home,Regular Season,1996,1,1,0,1.0
 1610612743,Denver,Nuggets,SkyDome,Toronto,home,Regular Season,1997,1,1,0,1.0
 1610612743,Denver,Nuggets,SkyDome,Toronto,home,Regular Season,1998,1,0,1,0.0
@@ -26352,6 +26406,7 @@
 1610612754,Indiana,Pacers,Kia Center,Orlando,home,Regular Season,2024,1,1,0,1.0
 1610612754,Indiana,Pacers,Kia Center,Orlando,home,Regular Season,2025,2,0,2,0.0
 1610612754,Indiana,Pacers,Kia Center,Orlando,home,Regular Season,2026,2,1,1,0.5
+1610612754,Indiana,Pacers,Kingdome,Seattle,home,Regular Season,1979,2,0,2,0.0
 1610612754,Indiana,Pacers,Kingdome,Seattle,home,Regular Season,1980,1,0,1,0.0
 1610612754,Indiana,Pacers,Kingdome,Seattle,home,Regular Season,1981,1,0,1,0.0
 1610612754,Indiana,Pacers,Kingdome,Seattle,home,Regular Season,1982,1,0,1,0.0
@@ -26813,6 +26868,8 @@
 1610612754,Indiana,Pacers,Scotiabank Arena,Toronto,home,Regular Season,2024,2,2,0,1.0
 1610612754,Indiana,Pacers,Scotiabank Arena,Toronto,home,Regular Season,2025,2,0,2,0.0
 1610612754,Indiana,Pacers,Scotiabank Arena,Toronto,home,Regular Season,2026,2,0,2,0.0
+1610612754,Indiana,Pacers,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,0,2,0.0
+1610612754,Indiana,Pacers,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,0,2,0.0
 1610612754,Indiana,Pacers,SkyDome,Toronto,home,Regular Season,1996,2,2,0,1.0
 1610612754,Indiana,Pacers,SkyDome,Toronto,home,Regular Season,1997,2,2,0,1.0
 1610612754,Indiana,Pacers,SkyDome,Toronto,home,Regular Season,1998,2,2,0,1.0
@@ -28592,6 +28649,7 @@
 1610612765,Detroit,Pistons,Kiel Auditorium,St. Louis,home,Regular Season,1966,6,0,6,0.0
 1610612765,Detroit,Pistons,Kiel Auditorium,St. Louis,home,Regular Season,1967,6,1,5,0.167
 1610612765,Detroit,Pistons,Kiel Auditorium,St. Louis,home,Regular Season,1968,3,1,2,0.333
+1610612765,Detroit,Pistons,Kingdome,Seattle,home,Regular Season,1979,1,0,1,0.0
 1610612765,Detroit,Pistons,Kingdome,Seattle,home,Regular Season,1980,1,0,1,0.0
 1610612765,Detroit,Pistons,Kingdome,Seattle,home,Regular Season,1981,1,0,1,0.0
 1610612765,Detroit,Pistons,Kingdome,Seattle,home,Regular Season,1982,1,0,1,0.0
@@ -29117,6 +29175,9 @@
 1610612765,Detroit,Pistons,Seattle Center Coliseum,Seattle,home,Regular Season,1973,3,1,2,0.333
 1610612765,Detroit,Pistons,Seattle Center Coliseum,Seattle,home,Regular Season,1974,3,3,0,1.0
 1610612765,Detroit,Pistons,Seattle Center Coliseum,Seattle,home,Regular Season,1975,2,1,1,0.5
+1610612765,Detroit,Pistons,Seattle Center Coliseum,Seattle,home,Regular Season,1976,2,0,2,0.0
+1610612765,Detroit,Pistons,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,0,2,0.0
+1610612765,Detroit,Pistons,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,0,2,0.0
 1610612765,Detroit,Pistons,SkyDome,Toronto,home,Regular Season,1996,2,2,0,1.0
 1610612765,Detroit,Pistons,SkyDome,Toronto,home,Regular Season,1997,2,2,0,1.0
 1610612765,Detroit,Pistons,SkyDome,Toronto,home,Regular Season,1998,2,2,0,1.0
@@ -31087,6 +31148,7 @@
 1610612745,Houston,Rockets,Kia Center,Orlando,home,Regular Season,2026,1,1,0,1.0
 1610612745,Houston,Rockets,Kiel Auditorium,St. Louis,home,Regular Season,1968,4,0,4,0.0
 1610612745,Houston,Rockets,Kingdome,Seattle,home,Playoffs,1982,2,0,2,0.0
+1610612745,Houston,Rockets,Kingdome,Seattle,home,Regular Season,1979,2,1,1,0.5
 1610612745,Houston,Rockets,Kingdome,Seattle,home,Regular Season,1980,1,0,1,0.0
 1610612745,Houston,Rockets,Kingdome,Seattle,home,Regular Season,1981,2,1,1,0.5
 1610612745,Houston,Rockets,Kingdome,Seattle,home,Regular Season,1982,3,1,2,0.333
@@ -31592,6 +31654,9 @@
 1610612745,Houston,Rockets,Seattle Center Coliseum,Seattle,home,Regular Season,1973,2,0,2,0.0
 1610612745,Houston,Rockets,Seattle Center Coliseum,Seattle,home,Regular Season,1974,2,1,1,0.5
 1610612745,Houston,Rockets,Seattle Center Coliseum,Seattle,home,Regular Season,1975,2,1,1,0.5
+1610612745,Houston,Rockets,Seattle Center Coliseum,Seattle,home,Regular Season,1976,2,0,2,0.0
+1610612745,Houston,Rockets,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,1,1,0.5
+1610612745,Houston,Rockets,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,0,2,0.0
 1610612745,Houston,Rockets,SkyDome,Toronto,home,Regular Season,1996,1,1,0,1.0
 1610612745,Houston,Rockets,SkyDome,Toronto,home,Regular Season,1997,1,0,1,0.0
 1610612745,Houston,Rockets,SkyDome,Toronto,home,Regular Season,1998,1,1,0,1.0
@@ -32627,6 +32692,7 @@
 1610612759,San Antonio,Spurs,Kia Center,Orlando,home,Regular Season,2025,1,0,1,0.0
 1610612759,San Antonio,Spurs,Kia Center,Orlando,home,Regular Season,2026,1,1,0,1.0
 1610612759,San Antonio,Spurs,Kingdome,Seattle,home,Playoffs,1982,3,2,1,0.667
+1610612759,San Antonio,Spurs,Kingdome,Seattle,home,Regular Season,1979,2,0,2,0.0
 1610612759,San Antonio,Spurs,Kingdome,Seattle,home,Regular Season,1980,1,0,1,0.0
 1610612759,San Antonio,Spurs,Kingdome,Seattle,home,Regular Season,1981,3,1,2,0.333
 1610612759,San Antonio,Spurs,Kingdome,Seattle,home,Regular Season,1982,2,1,1,0.5
@@ -33101,6 +33167,8 @@
 1610612759,San Antonio,Spurs,Scotiabank Arena,Toronto,home,Regular Season,2024,1,1,0,1.0
 1610612759,San Antonio,Spurs,Scotiabank Arena,Toronto,home,Regular Season,2025,1,1,0,1.0
 1610612759,San Antonio,Spurs,Scotiabank Arena,Toronto,home,Regular Season,2026,1,1,0,1.0
+1610612759,San Antonio,Spurs,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,1,1,0.5
+1610612759,San Antonio,Spurs,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,1,1,0.5
 1610612759,San Antonio,Spurs,SkyDome,Toronto,home,Regular Season,1996,1,1,0,1.0
 1610612759,San Antonio,Spurs,SkyDome,Toronto,home,Regular Season,1997,1,1,0,1.0
 1610612759,San Antonio,Spurs,SkyDome,Toronto,home,Regular Season,1998,1,1,0,1.0
@@ -34123,6 +34191,8 @@
 1610612756,Phoenix,Suns,Kia Center,Orlando,home,Regular Season,2024,1,0,1,0.0
 1610612756,Phoenix,Suns,Kia Center,Orlando,home,Regular Season,2025,1,0,1,0.0
 1610612756,Phoenix,Suns,Kia Center,Orlando,home,Regular Season,2026,1,0,1,0.0
+1610612756,Phoenix,Suns,Kingdome,Seattle,home,Playoffs,1979,3,1,2,0.333
+1610612756,Phoenix,Suns,Kingdome,Seattle,home,Regular Season,1979,2,0,2,0.0
 1610612756,Phoenix,Suns,Kingdome,Seattle,home,Regular Season,1980,3,1,2,0.333
 1610612756,Phoenix,Suns,Kingdome,Seattle,home,Regular Season,1981,3,2,1,0.667
 1610612756,Phoenix,Suns,Kingdome,Seattle,home,Regular Season,1982,3,1,2,0.333
@@ -34637,6 +34707,8 @@
 1610612756,Phoenix,Suns,Scotiabank Arena,Toronto,home,Regular Season,2024,1,0,1,0.0
 1610612756,Phoenix,Suns,Scotiabank Arena,Toronto,home,Regular Season,2025,1,0,1,0.0
 1610612756,Phoenix,Suns,Scotiabank Arena,Toronto,home,Regular Season,2026,1,0,1,0.0
+1610612756,Phoenix,Suns,Seattle Center Coliseum,Seattle,home,Playoffs,1976,3,1,2,0.333
+1610612756,Phoenix,Suns,Seattle Center Coliseum,Seattle,home,Playoffs,1979,1,0,1,0.0
 1610612756,Phoenix,Suns,Seattle Center Coliseum,Seattle,home,Regular Season,1969,3,1,2,0.333
 1610612756,Phoenix,Suns,Seattle Center Coliseum,Seattle,home,Regular Season,1970,4,2,2,0.5
 1610612756,Phoenix,Suns,Seattle Center Coliseum,Seattle,home,Regular Season,1971,2,0,2,0.0
@@ -34644,6 +34716,9 @@
 1610612756,Phoenix,Suns,Seattle Center Coliseum,Seattle,home,Regular Season,1973,3,1,2,0.333
 1610612756,Phoenix,Suns,Seattle Center Coliseum,Seattle,home,Regular Season,1974,4,2,2,0.5
 1610612756,Phoenix,Suns,Seattle Center Coliseum,Seattle,home,Regular Season,1975,4,2,2,0.5
+1610612756,Phoenix,Suns,Seattle Center Coliseum,Seattle,home,Regular Season,1976,3,1,2,0.333
+1610612756,Phoenix,Suns,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,1,1,0.5
+1610612756,Phoenix,Suns,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,0,2,0.0
 1610612756,Phoenix,Suns,SkyDome,Toronto,home,Regular Season,1996,1,1,0,1.0
 1610612756,Phoenix,Suns,SkyDome,Toronto,home,Regular Season,1997,1,0,1,0.0
 1610612756,Phoenix,Suns,SkyDome,Toronto,home,Regular Season,1998,1,1,0,1.0
@@ -35688,10 +35763,13 @@
 1610612760,Oklahoma City,Thunder,Kia Center,Orlando,home,Regular Season,2025,1,1,0,1.0
 1610612760,Oklahoma City,Thunder,Kia Center,Orlando,home,Regular Season,2026,1,1,0,1.0
 1610612760,Oklahoma City,Thunder,Kiel Auditorium,St. Louis,home,Regular Season,1968,5,0,5,0.0
+1610612760,Oklahoma City,Thunder,Kingdome,Seattle,home,Playoffs,1978,1,0,1,0.0
+1610612760,Oklahoma City,Thunder,Kingdome,Seattle,home,Playoffs,1979,6,5,1,0.833
 1610612760,Oklahoma City,Thunder,Kingdome,Seattle,home,Playoffs,1980,8,4,4,0.5
 1610612760,Oklahoma City,Thunder,Kingdome,Seattle,home,Playoffs,1982,5,3,2,0.6
 1610612760,Oklahoma City,Thunder,Kingdome,Seattle,home,Playoffs,1983,1,0,1,0.0
 1610612760,Oklahoma City,Thunder,Kingdome,Seattle,home,Playoffs,1984,2,1,1,0.5
+1610612760,Oklahoma City,Thunder,Kingdome,Seattle,home,Regular Season,1979,41,31,10,0.756
 1610612760,Oklahoma City,Thunder,Kingdome,Seattle,home,Regular Season,1980,41,33,8,0.805
 1610612760,Oklahoma City,Thunder,Kingdome,Seattle,home,Regular Season,1981,41,22,19,0.537
 1610612760,Oklahoma City,Thunder,Kingdome,Seattle,home,Regular Season,1982,41,31,10,0.756
@@ -36197,6 +36275,9 @@
 1610612760,Oklahoma City,Thunder,Scotiabank Arena,Toronto,home,Regular Season,2025,1,1,0,1.0
 1610612760,Oklahoma City,Thunder,Scotiabank Arena,Toronto,home,Regular Season,2026,1,1,0,1.0
 1610612760,Oklahoma City,Thunder,Seattle Center Coliseum,Seattle,home,Playoffs,1975,5,3,2,0.6
+1610612760,Oklahoma City,Thunder,Seattle Center Coliseum,Seattle,home,Playoffs,1976,3,2,1,0.667
+1610612760,Oklahoma City,Thunder,Seattle Center Coliseum,Seattle,home,Playoffs,1978,11,10,1,0.909
+1610612760,Oklahoma City,Thunder,Seattle Center Coliseum,Seattle,home,Playoffs,1979,3,3,0,1.0
 1610612760,Oklahoma City,Thunder,Seattle Center Coliseum,Seattle,home,Regular Season,1968,41,16,25,0.39
 1610612760,Oklahoma City,Thunder,Seattle Center Coliseum,Seattle,home,Regular Season,1969,40,22,18,0.55
 1610612760,Oklahoma City,Thunder,Seattle Center Coliseum,Seattle,home,Regular Season,1970,40,26,14,0.65
@@ -36205,6 +36286,9 @@
 1610612760,Oklahoma City,Thunder,Seattle Center Coliseum,Seattle,home,Regular Season,1973,41,16,25,0.39
 1610612760,Oklahoma City,Thunder,Seattle Center Coliseum,Seattle,home,Regular Season,1974,41,22,19,0.537
 1610612760,Oklahoma City,Thunder,Seattle Center Coliseum,Seattle,home,Regular Season,1975,40,24,16,0.6
+1610612760,Oklahoma City,Thunder,Seattle Center Coliseum,Seattle,home,Regular Season,1976,41,31,10,0.756
+1610612760,Oklahoma City,Thunder,Seattle Center Coliseum,Seattle,home,Regular Season,1977,41,27,14,0.659
+1610612760,Oklahoma City,Thunder,Seattle Center Coliseum,Seattle,home,Regular Season,1978,41,31,10,0.756
 1610612760,Oklahoma City,Thunder,SkyDome,Toronto,home,Regular Season,1996,1,0,1,0.0
 1610612760,Oklahoma City,Thunder,SkyDome,Toronto,home,Regular Season,1997,1,1,0,1.0
 1610612760,Oklahoma City,Thunder,SkyDome,Toronto,home,Regular Season,1998,1,1,0,1.0
@@ -38302,6 +38386,7 @@
 1610612757,Portland,Trail Blazers,Kia Center,Orlando,home,Regular Season,2026,1,0,1,0.0
 1610612757,Portland,Trail Blazers,Kingdome,Seattle,home,Playoffs,1980,2,0,2,0.0
 1610612757,Portland,Trail Blazers,Kingdome,Seattle,home,Playoffs,1983,1,1,0,1.0
+1610612757,Portland,Trail Blazers,Kingdome,Seattle,home,Regular Season,1979,2,0,2,0.0
 1610612757,Portland,Trail Blazers,Kingdome,Seattle,home,Regular Season,1980,3,0,3,0.0
 1610612757,Portland,Trail Blazers,Kingdome,Seattle,home,Regular Season,1981,3,2,1,0.667
 1610612757,Portland,Trail Blazers,Kingdome,Seattle,home,Regular Season,1982,3,0,3,0.0
@@ -38821,11 +38906,15 @@
 1610612757,Portland,Trail Blazers,Scotiabank Arena,Toronto,home,Regular Season,2024,1,1,0,1.0
 1610612757,Portland,Trail Blazers,Scotiabank Arena,Toronto,home,Regular Season,2025,1,1,0,1.0
 1610612757,Portland,Trail Blazers,Scotiabank Arena,Toronto,home,Regular Season,2026,1,0,1,0.0
+1610612757,Portland,Trail Blazers,Seattle Center Coliseum,Seattle,home,Playoffs,1978,3,0,3,0.0
 1610612757,Portland,Trail Blazers,Seattle Center Coliseum,Seattle,home,Regular Season,1971,3,0,3,0.0
 1610612757,Portland,Trail Blazers,Seattle Center Coliseum,Seattle,home,Regular Season,1972,3,0,3,0.0
 1610612757,Portland,Trail Blazers,Seattle Center Coliseum,Seattle,home,Regular Season,1973,3,2,1,0.667
 1610612757,Portland,Trail Blazers,Seattle Center Coliseum,Seattle,home,Regular Season,1974,3,0,3,0.0
 1610612757,Portland,Trail Blazers,Seattle Center Coliseum,Seattle,home,Regular Season,1975,3,0,3,0.0
+1610612757,Portland,Trail Blazers,Seattle Center Coliseum,Seattle,home,Regular Season,1976,3,1,2,0.333
+1610612757,Portland,Trail Blazers,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,1,1,0.5
+1610612757,Portland,Trail Blazers,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,1,1,0.5
 1610612757,Portland,Trail Blazers,SkyDome,Toronto,home,Regular Season,1996,1,1,0,1.0
 1610612757,Portland,Trail Blazers,SkyDome,Toronto,home,Regular Season,1997,1,0,1,0.0
 1610612757,Portland,Trail Blazers,SkyDome,Toronto,home,Regular Season,1998,1,1,0,1.0
@@ -39891,6 +39980,7 @@
 1610612744,Golden State,Warriors,Kiel Auditorium,St. Louis,home,Regular Season,1966,5,1,4,0.2
 1610612744,Golden State,Warriors,Kiel Auditorium,St. Louis,home,Regular Season,1967,3,0,3,0.0
 1610612744,Golden State,Warriors,Kiel Auditorium,St. Louis,home,Regular Season,1968,4,0,4,0.0
+1610612744,Golden State,Warriors,Kingdome,Seattle,home,Regular Season,1979,2,1,1,0.5
 1610612744,Golden State,Warriors,Kingdome,Seattle,home,Regular Season,1980,3,0,3,0.0
 1610612744,Golden State,Warriors,Kingdome,Seattle,home,Regular Season,1981,3,1,2,0.333
 1610612744,Golden State,Warriors,Kingdome,Seattle,home,Regular Season,1982,3,1,2,0.333
@@ -40430,6 +40520,9 @@
 1610612744,Golden State,Warriors,Seattle Center Coliseum,Seattle,home,Regular Season,1973,4,2,2,0.5
 1610612744,Golden State,Warriors,Seattle Center Coliseum,Seattle,home,Regular Season,1974,3,1,2,0.333
 1610612744,Golden State,Warriors,Seattle Center Coliseum,Seattle,home,Regular Season,1975,3,2,1,0.667
+1610612744,Golden State,Warriors,Seattle Center Coliseum,Seattle,home,Regular Season,1976,4,1,3,0.25
+1610612744,Golden State,Warriors,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,0,2,0.0
+1610612744,Golden State,Warriors,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,0,2,0.0
 1610612744,Golden State,Warriors,SkyDome,Toronto,home,Regular Season,1996,1,0,1,0.0
 1610612744,Golden State,Warriors,SkyDome,Toronto,home,Regular Season,1997,1,1,0,1.0
 1610612744,Golden State,Warriors,SkyDome,Toronto,home,Regular Season,1998,1,0,1,0.0
@@ -41515,6 +41608,9 @@
 1610612764,Washington,Wizards,Kiel Auditorium,St. Louis,home,Regular Season,1966,4,1,3,0.25
 1610612764,Washington,Wizards,Kiel Auditorium,St. Louis,home,Regular Season,1967,4,0,4,0.0
 1610612764,Washington,Wizards,Kiel Auditorium,St. Louis,home,Regular Season,1968,4,0,4,0.0
+1610612764,Washington,Wizards,Kingdome,Seattle,home,Playoffs,1978,1,1,0,1.0
+1610612764,Washington,Wizards,Kingdome,Seattle,home,Playoffs,1979,1,0,1,0.0
+1610612764,Washington,Wizards,Kingdome,Seattle,home,Regular Season,1979,2,1,1,0.5
 1610612764,Washington,Wizards,Kingdome,Seattle,home,Regular Season,1980,1,1,0,1.0
 1610612764,Washington,Wizards,Kingdome,Seattle,home,Regular Season,1981,1,0,1,0.0
 1610612764,Washington,Wizards,Kingdome,Seattle,home,Regular Season,1982,1,0,1,0.0
@@ -42027,6 +42123,8 @@
 1610612764,Washington,Wizards,Scotiabank Arena,Toronto,home,Regular Season,2024,2,0,2,0.0
 1610612764,Washington,Wizards,Scotiabank Arena,Toronto,home,Regular Season,2025,2,1,1,0.5
 1610612764,Washington,Wizards,Scotiabank Arena,Toronto,home,Regular Season,2026,1,0,1,0.0
+1610612764,Washington,Wizards,Seattle Center Coliseum,Seattle,home,Playoffs,1978,3,1,2,0.333
+1610612764,Washington,Wizards,Seattle Center Coliseum,Seattle,home,Playoffs,1979,1,0,1,0.0
 1610612764,Washington,Wizards,Seattle Center Coliseum,Seattle,home,Regular Season,1968,4,2,2,0.5
 1610612764,Washington,Wizards,Seattle Center Coliseum,Seattle,home,Regular Season,1969,2,1,1,0.5
 1610612764,Washington,Wizards,Seattle Center Coliseum,Seattle,home,Regular Season,1970,4,1,3,0.25
@@ -42035,6 +42133,9 @@
 1610612764,Washington,Wizards,Seattle Center Coliseum,Seattle,home,Regular Season,1973,2,2,0,1.0
 1610612764,Washington,Wizards,Seattle Center Coliseum,Seattle,home,Regular Season,1974,2,0,2,0.0
 1610612764,Washington,Wizards,Seattle Center Coliseum,Seattle,home,Regular Season,1975,2,1,1,0.5
+1610612764,Washington,Wizards,Seattle Center Coliseum,Seattle,home,Regular Season,1976,2,1,1,0.5
+1610612764,Washington,Wizards,Seattle Center Coliseum,Seattle,home,Regular Season,1977,2,1,1,0.5
+1610612764,Washington,Wizards,Seattle Center Coliseum,Seattle,home,Regular Season,1978,2,1,1,0.5
 1610612764,Washington,Wizards,SkyDome,Toronto,home,Regular Season,1996,2,0,2,0.0
 1610612764,Washington,Wizards,SkyDome,Toronto,home,Regular Season,1997,2,0,2,0.0
 1610612764,Washington,Wizards,SkyDome,Toronto,home,Regular Season,1998,1,1,0,1.0

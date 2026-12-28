@@ -40,7 +40,8 @@ LIVE_DIR = os.path.join(ROOT, "data", "live")
 BASE_DIR = os.path.join(ROOT, "output")
 COMBINED_DIR = os.path.join(ROOT, "output_live")
 
-SUPPORT_FILES = ["arena_mapping.csv", "arena_mapping_pre2007.csv", "historical_attendance.csv",
+SUPPORT_FILES = ["arena_mapping.csv", "arena_mapping_pre2007.csv",
+                 "arena_game_overrides_pre2007.csv", "historical_attendance.csv",
                  "franchise_names.csv", "TeamHistories.csv", "Players.csv"]
 
 # season-keyed outputs: (file, script that writes it)

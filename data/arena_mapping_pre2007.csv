@@ -69,7 +69,9 @@ Washington,Bullets,1974,1997,Capital Centre,Landover,later USAir Arena; demolish
 Washington,Wizards,1998,2006,Capital One Arena,Washington,as MCI Center; name change from Bullets in 1997
 Capital,Bullets,1974,1974,Capital Centre,Landover,one-season 'Capital Bullets' branding before Washington Bullets
 Philadelphia,Warriors,1962,1962,Philadelphia Arena,Philadelphia,"VERIFY: final Philadelphia season before 1963 San Francisco move, building not independently confirmed for this specific era"
-Seattle,SuperSonics,1968,1975,Seattle Center Coliseum,Seattle,"verified via incidental confirmation (1969-70 and 1974-75 game logs); 1976-1979 NOT verified, left as a known gap alongside the existing Kingdome VERIFY flag"
+Seattle,SuperSonics,1968,1975,Seattle Center Coliseum,Seattle,"verified via incidental confirmation (1969-70 and 1974-75 game logs); 1976-1979 covered by the next two rows"
+Seattle,SuperSonics,1976,1978,Seattle Center Coliseum,Seattle,"1978 Finals Game 4 was at the Kingdome, see arena_game_overrides_pre2007.csv"
+Seattle,SuperSonics,1979,1979,Kingdome,Seattle,"first Kingdome season; three playoff games were at the Coliseum, see arena_game_overrides_pre2007.csv"
 San Diego,Rockets,1968,1971,San Diego Sports Arena,San Diego,"pre-Houston era, earlier tenant of this building"
 Houston,Rockets,1972,1975,Hofheinz Pavilion,Houston,some Astrodome games in 1971-72 per some sources
 St. Louis,Hawks,1962,1968,Kiel Auditorium,St. Louis,pre-Atlanta move
