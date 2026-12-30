@@ -77,8 +77,8 @@ a:hover{text-decoration:underline;text-underline-offset:2px}
 .show-all-btn:hover{border-color:var(--text)}
 
 /* ---------- faces and logos (hydrated by app.js) ----------
-   Faces: nba-headshots cut-outs shown whole on a light grey circle, initials
-   underneath until (and unless) the image loads. Logos: nba-headshots team
+   Faces: nba-headshots face-fill (face-fill-320 above 64px) on a light grey
+   circle, nothing at all for a player without a file. Logos: nba-headshots team
    files, only for a name that matches the logo's era; nothing otherwise. */
 .f,.ph{position:relative;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;overflow:hidden;
   background:#f0f0f2;flex-shrink:0;vertical-align:middle;font-family:var(--sans);font-weight:700;font-style:normal;color:#55555c;line-height:1}
@@ -87,6 +87,8 @@ a:hover{text-decoration:underline;text-underline-offset:2px}
 .ph{width:var(--s,72px);height:var(--s,72px);font-size:calc(var(--s,72px) * .34)}
 .f>img,.ph>img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:contain;display:block}
 .f.pend{display:none}
+.f.none,.ph.none{background:none;box-shadow:none}
+.stat-card .num .f.none,.ehero .ph.none{display:none}
 .lg{display:inline-flex;width:18px;height:18px;margin-right:.3rem;vertical-align:-4px;flex-shrink:0;font-style:normal}
 .lg:empty{display:none}
 .lg img{width:100%;height:100%;object-fit:contain}

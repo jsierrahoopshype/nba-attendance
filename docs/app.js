@@ -65,8 +65,8 @@ const cityLink = (slug, name) => '<a href="' + cityHref(slug) + '">' + esc(name)
 const slugify = name => String(name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 
 /* ---------- faces and logos (the Head to Head section's sources and rules) ----------
-   Faces: nba-headshots cut-outs, face-fill first (the face filling the circle),
-   face-tight when a player has none, and NOTHING when neither exists (no
+   Faces: nba-headshots face-fill (up to 64px) and face-fill-320 (above that),
+   the one HoopsMatic look, and NOTHING when a player has no file (no
    initials circle, a HoopsMatic-wide rule). The personId -> file name list is
    data/heads.json (live/build_heads.py), so no image is ever requested for a
    player without one, and no empty circle is drawn for him. The image
@@ -79,8 +79,7 @@ const slugify = name => String(name).toLowerCase().replace(/[^a-z0-9]+/g, "-").r
    Pages render small placeholders (<i class=f data-p=ID>AB</i>,
    <i class=lg data-t="Team">); hydrate() below fills them, wherever they appear. */
 const FACE_FILL = "https://jsierrahoopshype.github.io/nba-headshots/players/headshots/face-fill/";
-const FACE_TIGHT = "https://jsierrahoopshype.github.io/nba-headshots/players/headshots/face-tight/";
-const BUST = "https://jsierrahoopshype.github.io/nba-headshots/players/headshots/head-uniform-sharp/";
+const FACE_FILL_320 = "https://jsierrahoopshype.github.io/nba-headshots/players/headshots/face-fill-320/";
 const LOGOS = "https://jsierrahoopshype.github.io/nba-headshots/teams/logos/";
 const CURRENT_TEAMS = new Set(["Atlanta Hawks", "Boston Celtics", "Brooklyn Nets", "Charlotte Hornets", "Chicago Bulls",
   "Cleveland Cavaliers", "Dallas Mavericks", "Denver Nuggets", "Detroit Pistons", "Golden State Warriors", "Houston Rockets",
@@ -101,9 +100,10 @@ function initials(name) {
   return w.length ? (w[0][0] + (w.length > 1 ? w[w.length - 1][0] : "")).toUpperCase() : "?";
 }
 // A face only for a player with a photo. Before heads.json has loaded the
-// placeholder stays hidden (.pend); hydrate() then shows it or removes it.
+// placeholder stays hidden (.pend); hydrate() then shows it, or
+// leaves the space empty so names stay lined up.
 const face = (id, name) => {
-  if (HEADS && !HEADS[id]) return "";
+  if (HEADS && !HEADS[id]) return '<i class="f none"></i>';
   return '<i class="f' + (HEADS ? "" : " pend") + '" data-p="' + esc(id) + '"></i>';
 };
 const teamLogo = team => logoUrl(team) ? '<i class="lg" data-t="' + esc(team) + '"></i>' : "";
@@ -124,14 +124,11 @@ const headsP = fetch(DATA + "/heads.json").then(r => r.ok ? r.json() : {}).catch
   .then(h => { HEADS = h; queueHydrate(); });
 const arenasP = fetch(DATA + "/buildings/index.json").then(r => r.ok ? r.json() : []).catch(() => [])
   .then(list => { ARENA_TEAM = {}; list.forEach(b => { if (b.home_team) ARENA_TEAM[b.slug] = b.home_team; }); queueHydrate(); });
-function addImg(el, src, fallback, onload, onfail) {
+function addImg(el, src, onload, onfail) {
   const img = new Image();
   img.alt = ""; img.loading = "lazy"; img.decoding = "async";
   img.onload = () => { if (onload) onload(); };
-  img.onerror = () => {
-    if (fallback && img.dataset.t !== "1") { img.dataset.t = "1"; img.src = fallback; }
-    else if (onfail) onfail(); else img.remove();
-  };
+  img.onerror = () => { if (onfail) onfail(); else img.remove(); };
   img.src = src;
   el.appendChild(img);
 }
@@ -139,11 +136,11 @@ function hydrate(root) {
   if (HEADS) root.querySelectorAll("i.f[data-p], .ph[data-p]").forEach(el => {
     const stem = HEADS[el.dataset.p];
     el.removeAttribute("data-p");
-    if (!stem) { el.remove(); return; }                  // no photo: no circle at all
     el.classList.remove("pend");
+    if (!stem) { el.classList.add("none"); return; }      // no photo: an empty space, no circle
     const big = el.classList.contains("ph");
-    addImg(el, (big ? BUST : FACE_FILL) + stem + ".webp", FACE_TIGHT + stem + ".webp", () => el.classList.add("hs"),
-      () => el.remove());                                 // both files failed: no circle either
+    addImg(el, (big ? FACE_FILL_320 : FACE_FILL) + stem + ".webp", () => el.classList.add("hs"),
+      () => { el.classList.add("none"); el.textContent = ""; });   // the file failed: the same
   });
   root.querySelectorAll("i.lg[data-t]").forEach(el => {
     const u = logoUrl(el.dataset.t); el.removeAttribute("data-t");
