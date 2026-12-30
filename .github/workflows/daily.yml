@@ -67,8 +67,7 @@ jobs:
         run: |
           TMP="$RUNNER_TEMP/heads"
           if git clone -q --depth 1 --filter=blob:none --no-checkout https://github.com/jsierrahoopshype/nba-headshots "$TMP"; then
-            git -C "$TMP" ls-tree --name-only HEAD players/headshots/face-tight/ players/headshots/face-fill/ \
-              players/headshots/head-uniform-sharp/ > "$RUNNER_TEMP/heads.txt"
+            git -C "$TMP" ls-tree --name-only HEAD players/headshots/face-fill/ > "$RUNNER_TEMP/heads.txt"
             python3 live/build_heads.py "$RUNNER_TEMP/heads.txt" || echo "::warning::headshot list not rebuilt; keeping the committed one"
           else
             echo "::warning::nba-headshots unreachable; keeping the committed headshot list"

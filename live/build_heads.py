@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """personId -> headshot file stem, from a listing of the nba-headshots repo.
 
-The daily Action lists (names only, no images) players/headshots/face-tight/,
-face-fill/ and head-uniform-sharp/ in jsierrahoopshype/nba-headshots and passes
+The daily Action lists (names only, no images) players/headshots/face-fill/ in
+jsierrahoopshype/nba-headshots (face-fill-320/ holds the same names) and passes
 that listing here. Files are named <personId>-<slug>.webp, so the personId is the
 part before the first hyphen. Only players who appear in this section are kept.
 
 Writes data/heads.json: {"<personId>": "<stem>"}. The pages build each image
-URL from the stem (face-fill first, face-tight as the fallback, the bust for
-page headers) and show the player's initials when no file exists.
+URL from the stem (face-fill, or face-fill-320 for page headers) and show
+nothing when no file exists.
 """
 import json
 import os
@@ -44,7 +44,7 @@ def main():
     stems = {}
     for line in listing:
         name = os.path.basename(line)
-        if not name.endswith(".webp"):
+        if not name.endswith(".webp") or "/face-fill/" not in line:
             continue
         stem = name[:-5]
         m = STEM.match(stem)
